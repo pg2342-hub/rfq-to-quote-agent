@@ -61,7 +61,7 @@ def money(x):
 
 def quote_doc(rid, rec):
     """The artifact a rep (or later the customer) sees for one RFQ, from run 1."""
-    out = finalize(rec["reading"])
+    out = finalize(rec["reading"], rid)
     r = rfqs()[rid]
     br = catalog()["branches"].get(out["reading"].get("ship_branch"), "branch not set")
     head = (f'<div class="qhead"><span class="mono">Q-{rid}</span><span>{E(br)}</span>'
@@ -103,7 +103,7 @@ def ladder(auto):
     return (f'<div class="ladder">{"".join(rows)}</div>'
             f'<p class="note">The eval is the first bar. The second comes from the pilot itself: in weeks {pb["weeks"]}, at least '
             f'{pb["min_drafts"]} rep-approved drafts of that type, {round(pb["unedited_share"] * 100)}% sent without edits, and '
-            f'{pb["price_edits"]} price edits. A type that clears both may go out without a rep from week 5; everything else stays in review.</p>')
+            f'{pb["price_edits"]} price edits. A type that clears both may go out without a rep from week 7; everything else stays in review.</p>')
 
 
 def holdout_table(h):
@@ -157,7 +157,7 @@ def main():
                     f'<details><summary>RFQ and what run 1 produced</summary>{rfq_html}{q_html}</details></td>'
                     f'<td><b>{ROUTE_WORD[exp["route"]]}</b></td>{ccell}{kcell}</tr>')
         picker.append((c["id"], c["title"], rfq_html, q_html))
-    first = next(p for p in picker if p[0] == "RFQ-7008")
+    first = next(p for p in picker if p[0] == "RFQ-7010")
     opts = "".join(f'<option value="{p[0]}"{" selected" if p is first else ""}>{p[0]}: {E(p[1])}</option>' for p in picker)
     tpl = "".join(f'<template id="t-{p[0]}">{p[2]}{p[3]}</template>' for p in picker)
     cl_min = min(x["passed"] for x in cl["summary"]["by_run"])
@@ -210,7 +210,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 
 <div class="head">
 <h1>RFQ to quote agent</h1>
-<p class="lead">A metals service center gets requests for quote by email, web form and phone, written in trade shorthand. This agent reads each one against the catalog and says what the customer asked for. Code then prices it from the price book, checks stock at the ship-from branch, and routes it: a draft quote ready to go, a rep, or a question back to the customer. Nothing is sent.</p>
+<p class="lead">A metals service center gets requests for quote by email, web form and phone, written in trade shorthand. This agent reads each one against the catalog and says what the customer asked for. Code then prices it from the price book, checks stock at the ship-from branch, and routes it to a draft quote ready to go, a rep, or a question back to the customer. Nothing is sent.</p>
 </div>
 
 <section class="verdict" aria-labelledby="verdict-h">
@@ -223,7 +223,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 <div><b>{cl_min} / 30</b><span>RFQs right on the weakest of 3 live runs ({cl_crit} critical errors in all)</span></div>
 <div><b>{kw1['passed']} / 30</b><span>for the keyword parser, with {kw1['critical']} critical errors</span></div>
 <div><b>${per:.3f}</b><span>model cost per RFQ, at list price</span></div>
-<div><b>{med:.0f} s</b><span>median time per RFQ</span></div>
+<div><b>{med:.1f} s</b><span>median time per RFQ</span></div>
 </div>
 
 <div class="layout">
@@ -233,12 +233,12 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
   <div class="work"><div id="w-rfq">{first[2]}</div><div id="w-q">{first[3]}</div></div>
 
   <h2 id="why">Why it is built this way</h2>
-  <p class="point">Quoting is where a distributor wins or loses the order, and the hard part is not arithmetic. It is reading <b class="mono">1/2 x 4 A36, qty 12 @ 10'-0"</b> correctly, knowing that 4140 is not 4130, and noticing when a request needs a burn table or a question back. So the model only reads. Prices, stock and limits are code the distributor already trusts.</p>
+  <p class="point">Quoting is where a distributor wins or loses the order, and the hard part is not arithmetic. It is reading <b class="mono">2" sch 40 A53 pipe, 15 joints full length, and 8 pcs cut 5 ft</b> correctly, knowing that 4140 is not 4130, and noticing when a request needs a burn table, a rep's call on the yield, or a question back. That is why the model only reads. Prices, stock, yields, and limits are code the distributor already trusts.</p>
   <ol class="flow">
     <li><b>Inbound RFQ</b>Email, web form, or a rep's call note, as written.</li>
     <li><b>Reading</b>Claude names catalog items, quantities, units, cut lengths, custom work and gaps.</li>
     <li><b>Price and stock</b>Code prices from the price book with saw cuts and kerf, and checks the branch shelf.</li>
-    <li><b>Route</b>Draft quote, rep review, or a question. In weeks 1 to 4 a rep sees every one.</li>
+    <li><b>Route</b>Draft quote, rep review, or a question. In the shadow weeks a rep sees every one.</li>
   </ol>
 
   <h2 id="ladder">Earned autonomy, by quote type</h2>
@@ -259,6 +259,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 <aside class="side" aria-label="About this build">
   <nav aria-label="On this page"><a href="#try">Read one RFQ</a><a href="#why">Why it is built this way</a><a href="#ladder">Earned autonomy</a><a href="#holdout">Holdout</a><a href="#detail">Every RFQ</a></nav>
   <div><h3>Data note</h3><p>Invented: the 30 RFQs, senders and companies, the 120 accounts, and the stock counts and prices per hundredweight in the catalog. Physical: item weights, from steel, stainless and aluminum densities and published nominal weights for the beam, channel, tube and pipe sizes. The right route for each RFQ is my labeling.</p></div>
+  <div><h3>Fixes after the live runs</h3><p>Two changes came from review, not from changing readings. The guard first compared grades exactly, which held 5 correct RFQs ("A500" against "A500 Gr B"); it now matches whole grade tokens, still refuses 4130 for 4140 HT, and checks the grade appears in the RFQ. Cuts that divide the bar exactly, where kerf decides whether a 20 foot bar gives one 10 foot piece or two, now go to a rep instead of being priced at the strict yield, and those 5 labels changed to rep. The recorded readings were re-graded unchanged, and the 30 cases were seen while making both fixes.</p></div>
   <div><h3>Run it yourself</h3><p>Python 3.12. Grading the recorded runs needs no API key.</p><pre>pip install -r requirements.txt
 pytest -q
 golive run golive.yml \\

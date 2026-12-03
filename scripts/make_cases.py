@@ -5,7 +5,8 @@ trade shorthand, mixed units, missing fields, attachments mentioned but not pars
 
 Expected route:
   auto  every line identified, in stock at the ship-from branch, saw cuts at most, under the limit
-  rep   a rep must handle it (custom processing, item or grade not in stock at that branch, over the limit)
+  rep   a rep must handle it (custom processing, item or grade not in stock at that branch, over the
+        limit, or a cut that divides the bar exactly, where kerf decides the yield)
   ask   the RFQ is missing something only the customer can answer
 """
 from __future__ import annotations
@@ -48,18 +49,18 @@ add(5, "stock_full", "Beams for a jobsite", "phone note", "Rep note from call wi
     "auto", [L("W-A992-8x31", 3, None, "A992")], "HOU")
 
 # B. Saw cut to length: auto
-add(6, "saw_cut", "Tube cut to length", "email", "Kris Albee <kalbee@albee-railings.example>",
+add(6, "saw_cut", "Tube cut to an exact divisor of the stick", "email", "Kris Albee <kalbee@albee-railings.example>",
     "2x2 tube cut", "Need 40 pcs 2x2x3/16 square tube cut to 36\". A500.\nWill pick up at BHM.",
-    "auto", [L("HSS-2x2x0188", 40, 36, "A500 Gr B")], "BHM")
-add(7, "saw_cut", "Short cut pieces of round bar", "web form", "Priya Nair, Southern Pin & Shaft",
+    "rep", [L("HSS-2x2x0188", 40, 36, "A500 Gr B")], "BHM")
+add(7, "saw_cut", "Six-inch pieces from a twelve-foot bar", "web form", "Priya Nair, Southern Pin & Shaft",
     "Request a quote", "1\" 1018 cold finish round, 50 pieces @ 6 inches. ATL.",
-    "auto", [L("RB-1018-1", 50, 6, "1018 CF")], "ATL")
-add(8, "saw_cut", "Two angle sizes, two cut lengths", "email", "Tom Reyes <treyes@texstar-racks.example>",
+    "rep", [L("RB-1018-1", 50, 6, "1018 CF")], "ATL")
+add(8, "saw_cut", "Two angle sizes, both cuts divide the bar", "email", "Tom Reyes <treyes@texstar-racks.example>",
     "angle", "L3x3x1/4 angle, 24 pcs cut to 48\", plus 10 pcs 2x2x1/4 angle 30\" - Houston",
-    "auto", [L("L-A36-3x3x025", 24, 48, "A36"), L("L-A36-2x2x025", 10, 30, "A36")], "HOU")
-add(9, "saw_cut", "Half-length cuts that need a full stick each", "email", "Ben Okafor <ben@okafor-trailers.example>",
+    "rep", [L("L-A36-3x3x025", 24, 48, "A36"), L("L-A36-2x2x025", 10, 30, "A36")], "HOU")
+add(9, "saw_cut", "Ten-foot cuts from twenty-foot bar: kerf decides the yield", "email", "Ben Okafor <ben@okafor-trailers.example>",
     "flat bar", "flat bar 1/2 x 4 A36, qty 12 @ 10'-0\". Deliver to Birmingham.",
-    "auto", [L("FB-A36-05x4", 12, 120, "A36")], "BHM")
+    "rep", [L("FB-A36-05x4", 12, 120, "A36")], "BHM")
 add(10, "saw_cut", "Full joints and cut pieces of the same pipe", "email", "Gail Moss <gmoss@moss-irrigation.example>",
     "2 inch pipe", "Need 2\" sch 40 A53 pipe, 15 joints full length, and 8 pcs cut 5 ft. Ship Atlanta.",
     "auto", [L("PIPE-A53-2-S40", 15, None, "A53 B"), L("PIPE-A53-2-S40", 8, 60, "A53 B")], "ATL")
@@ -110,9 +111,9 @@ add(26, "multi_line", "One line short at the branch", "email", "Greg Hollis <gho
     "rep", [L("W-A992-8x31", 8, None, "A992"), L("HSS-4x4x025", 30, None, "A500 Gr B"), L("P-A36-0500", 50, None, "A36")], "BHM")
 add(27, "multi_line", "Over the branch's stock and over the auto-send limit", "email", "Faye Kim <fkim@kim-barges.example>",
     "plate", "1/2\" A36 plate qty 20 sheets 96x240, Houston, MTRs required", "rep", [L("P-A36-0500", 20, None, "A36")], "HOU")
-add(28, "multi_line", "Heat-treated bar plus cut cold finish", "email", "Vic Chen <vchen@chen-hydraulics.example>",
+add(28, "multi_line", "Heat-treated bar plus an exact-divisor cut", "email", "Vic Chen <vchen@chen-hydraulics.example>",
     "rd bar", "quote 3 pcs 4140 HT 2\" rd x 12', plus 10 pcs 1\" 1018 CF cut 18\", Houston",
-    "auto", [L("RB-4140HT-2", 3, None, "4140 HT"), L("RB-1018-1", 10, 18, "1018 CF")], "HOU")
+    "rep", [L("RB-4140HT-2", 3, None, "4140 HT"), L("RB-1018-1", 10, 18, "1018 CF")], "HOU")
 add(29, "multi_line", "Ordered in feet", "email", "Joe Barr <jbarr@barr-farm-supply.example>",
     "angle", "need 1000 ft of 2x2x1/4 angle, Birmingham", "auto", [L("L-A36-2x2x025", 50, None, "A36")], "BHM")
 add(30, "multi_line", "Aluminum plate", "web form", "Rosa Patel, Patel Marine",

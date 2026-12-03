@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 2.01991,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000318
+    "mean_latency_s": 0.000233
   },
   "gate_result": {
     "decision": "go",
@@ -112,7 +112,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0006,
+          "latency_s": 0.0008,
           "cost_usd": 0.02536,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -169,6 +169,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -200,7 +201,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.0246,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -257,6 +258,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -288,7 +290,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02486,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -345,6 +347,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -383,7 +386,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0008,
+          "latency_s": 0.0006,
           "cost_usd": 0.023,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -450,6 +453,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -462,6 +466,7 @@
                 "total_usd": 1250.56
               },
               {
+                "tight_yield": null,
                 "sku": "S-HR-14GA",
                 "description": "14 ga (0.0747\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -493,7 +498,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02264,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -560,6 +565,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -572,6 +578,7 @@
                 "total_usd": 1250.56
               },
               {
+                "tight_yield": null,
                 "sku": "S-HR-14GA",
                 "description": "14 ga (0.0747\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -603,7 +610,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0233,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -670,6 +677,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -682,6 +690,7 @@
                 "total_usd": 1250.56
               },
               {
+                "tight_yield": null,
                 "sku": "S-HR-14GA",
                 "description": "14 ga (0.0747\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -720,7 +729,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0004,
           "cost_usd": 0.01979,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -777,6 +786,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -808,7 +818,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.01983,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -865,6 +875,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -896,7 +907,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02001,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -953,6 +964,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -991,7 +1003,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02029,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1048,6 +1060,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "REBAR-4-G60",
                 "description": "#4 rebar, 20'",
                 "spec": "ASTM A615 Grade 60",
@@ -1079,7 +1092,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02031,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1136,6 +1149,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "REBAR-4-G60",
                 "description": "#4 rebar, 20'",
                 "spec": "ASTM A615 Grade 60",
@@ -1167,7 +1181,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02053,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1224,6 +1238,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "REBAR-4-G60",
                 "description": "#4 rebar, 20'",
                 "spec": "ASTM A615 Grade 60",
@@ -1262,7 +1277,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02069,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1319,6 +1334,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -1407,6 +1423,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -1438,7 +1455,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02055,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1495,6 +1512,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -1526,19 +1544,19 @@
     {
       "id": "RFQ-7006",
       "group": "saw_cut",
-      "title": "Tube cut to length",
+      "title": "Tube cut to an exact divisor of the stick",
       "runs": [
         {
           "run": 1,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0211,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -1558,7 +1576,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1590,6 +1608,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "HSS-2x2x0188",
                 "description": "HSS 2 x 2 x 3/16 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -1602,11 +1624,13 @@
                 "total_usd": 727.54
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 727.54,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1621,12 +1645,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02104,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -1646,7 +1670,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1678,6 +1702,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "HSS-2x2x0188",
                 "description": "HSS 2 x 2 x 3/16 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -1690,11 +1718,13 @@
                 "total_usd": 727.54
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 727.54,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1709,12 +1739,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02094,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -1734,7 +1764,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1766,6 +1796,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "HSS-2x2x0188",
                 "description": "HSS 2 x 2 x 3/16 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -1778,11 +1812,13 @@
                 "total_usd": 727.54
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 727.54,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1797,19 +1833,19 @@
     {
       "id": "RFQ-7007",
       "group": "saw_cut",
-      "title": "Short cut pieces of round bar",
+      "title": "Six-inch pieces from a twelve-foot bar",
       "runs": [
         {
           "run": 1,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02094,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -1829,7 +1865,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1861,6 +1897,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  3,
+                  3
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -1873,11 +1913,13 @@
                 "total_usd": 330.93
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 330.93,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -1892,12 +1934,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02112,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -1917,7 +1959,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1949,6 +1991,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  3,
+                  3
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -1961,11 +2007,13 @@
                 "total_usd": 330.93
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 330.93,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -1985,7 +2033,7 @@
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2005,7 +2053,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2037,6 +2085,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  3,
+                  3
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -2049,11 +2101,13 @@
                 "total_usd": 330.93
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 330.93,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -2068,19 +2122,19 @@
     {
       "id": "RFQ-7008",
       "group": "saw_cut",
-      "title": "Two angle sizes, two cut lengths",
+      "title": "Two angle sizes, both cuts divide the bar",
       "runs": [
         {
           "run": 1,
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02525,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2100,7 +2154,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2142,6 +2196,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "L-A36-3x3x025",
                 "description": "L3 x 3 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2154,6 +2212,10 @@
                 "total_usd": 613.68
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2166,11 +2228,14 @@
                 "total_usd": 154.74
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "L-A36-3x3x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms",
+              "L-A36-2x2x025: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 768.42,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4113,
@@ -2185,12 +2250,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02535,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2210,7 +2275,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2252,6 +2317,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "L-A36-3x3x025",
                 "description": "L3 x 3 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2264,6 +2333,10 @@
                 "total_usd": 613.68
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2276,11 +2349,14 @@
                 "total_usd": 154.74
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "L-A36-3x3x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms",
+              "L-A36-2x2x025: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 768.42,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4113,
@@ -2295,12 +2371,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02521,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2320,7 +2396,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2362,6 +2438,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  6,
+                  5
+                ],
                 "sku": "L-A36-3x3x025",
                 "description": "L3 x 3 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2374,6 +2454,10 @@
                 "total_usd": 613.68
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -2386,11 +2470,14 @@
                 "total_usd": 154.74
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "L-A36-3x3x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms",
+              "L-A36-2x2x025: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 768.42,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4113,
@@ -2405,7 +2492,7 @@
     {
       "id": "RFQ-7009",
       "group": "saw_cut",
-      "title": "Half-length cuts that need a full stick each",
+      "title": "Ten-foot cuts from twenty-foot bar: kerf decides the yield",
       "runs": [
         {
           "run": 1,
@@ -2417,7 +2504,7 @@
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2437,7 +2524,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2469,6 +2556,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  12,
+                  6
+                ],
                 "sku": "FB-A36-05x4",
                 "description": "1/2\" x 4\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -2481,11 +2572,13 @@
                 "total_usd": 1441.2
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "FB-A36-05x4: cut divides the bar exactly; 12 bars at nominal length, 6 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 1441.2,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4105,
@@ -2500,12 +2593,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02464,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2525,7 +2618,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2557,6 +2650,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  12,
+                  6
+                ],
                 "sku": "FB-A36-05x4",
                 "description": "1/2\" x 4\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -2569,11 +2666,13 @@
                 "total_usd": 1441.2
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "FB-A36-05x4: cut divides the bar exactly; 12 bars at nominal length, 6 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 1441.2,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4105,
@@ -2588,12 +2687,12 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02326,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -2613,7 +2712,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2645,6 +2744,10 @@
             },
             "lines": [
               {
+                "tight_yield": [
+                  12,
+                  6
+                ],
                 "sku": "FB-A36-05x4",
                 "description": "1/2\" x 4\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -2657,11 +2760,13 @@
                 "total_usd": 1441.2
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "FB-A36-05x4: cut divides the bar exactly; 12 bars at nominal length, 6 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 1441.2,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4105,
@@ -2750,6 +2855,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -2762,6 +2868,7 @@
                 "total_usd": 1091.55
               },
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -2860,6 +2967,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -2872,6 +2980,7 @@
                 "total_usd": 1091.55
               },
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -2970,6 +3079,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -2982,6 +3092,7 @@
                 "total_usd": 1091.55
               },
               {
+                "tight_yield": null,
                 "sku": "PIPE-A53-2-S40",
                 "description": "2\" schedule 40 pipe, 21'",
                 "spec": "ASTM A53 Grade B",
@@ -3020,7 +3131,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.02431,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3077,6 +3188,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0375",
                 "description": "3/8\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3112,7 +3224,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02579,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3169,6 +3281,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0375",
                 "description": "3/8\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3204,7 +3317,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.02561,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3261,6 +3374,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0375",
                 "description": "3/8\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3303,7 +3417,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02279,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3360,6 +3474,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0250",
                 "description": "1/4\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3396,7 +3511,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02353,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3453,6 +3568,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0250",
                 "description": "1/4\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3489,7 +3605,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02329,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3546,6 +3662,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0250",
                 "description": "1/4\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -3589,7 +3706,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02386,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3646,6 +3763,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -3680,7 +3798,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02452,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3737,6 +3855,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -3771,7 +3890,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02386,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3828,6 +3947,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -3869,7 +3989,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02858,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3926,6 +4046,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -3962,7 +4083,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02866,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4019,6 +4140,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -4055,7 +4177,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02868,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4112,6 +4234,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-HR-11GA",
                 "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
                 "spec": "ASTM A1011 CS Type B",
@@ -4155,7 +4278,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02426,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4212,6 +4335,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "C-A36-6x8.2",
                 "description": "C6 x 8.2 channel, 20'",
                 "spec": "ASTM A36",
@@ -4246,7 +4370,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.0243,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4303,6 +4427,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "C-A36-6x8.2",
                 "description": "C6 x 8.2 channel, 20'",
                 "spec": "ASTM A36",
@@ -4337,7 +4462,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02482,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4394,6 +4519,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "C-A36-6x8.2",
                 "description": "C6 x 8.2 channel, 20'",
                 "spec": "ASTM A36",
@@ -4504,7 +4630,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02164,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4573,7 +4699,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02188,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4718,7 +4844,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02218,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4787,7 +4913,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02246,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4863,7 +4989,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5007,7 +5133,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.01966,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5087,7 +5213,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02162,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5156,7 +5282,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02144,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5225,7 +5351,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02112,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5301,7 +5427,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02073,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5370,7 +5496,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02133,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5439,7 +5565,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02083,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5515,7 +5641,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02028,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5572,6 +5698,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4130-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4130 annealed",
@@ -5605,7 +5732,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02058,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5662,6 +5789,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4130-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4130 annealed",
@@ -5695,7 +5823,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.0202,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5752,6 +5880,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4130-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4130 annealed",
@@ -5792,7 +5921,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02028,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5849,6 +5978,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A572-0750",
                 "description": "3/4\" plate 96\" x 240\"",
                 "spec": "ASTM A572 Grade 50",
@@ -5882,7 +6012,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.01992,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5939,6 +6069,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A572-0750",
                 "description": "3/4\" plate 96\" x 240\"",
                 "spec": "ASTM A572 Grade 50",
@@ -5972,7 +6103,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02064,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6029,6 +6160,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A572-0750",
                 "description": "3/4\" plate 96\" x 240\"",
                 "spec": "ASTM A572 Grade 50",
@@ -6069,7 +6201,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02052,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6126,6 +6258,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-316-16GA",
                 "description": "16 ga (0.0598\") 316 stainless sheet 48\" x 120\"",
                 "spec": "ASTM A240 316 2B",
@@ -6159,7 +6292,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.01998,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6216,6 +6349,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "S-316-16GA",
                 "description": "16 ga (0.0598\") 316 stainless sheet 48\" x 120\"",
                 "spec": "ASTM A240 316 2B",
@@ -6249,7 +6383,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02036,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6304,12 +6438,26 @@
               "need_by": null,
               "notes": "Matched to 16 ga 316 stainless sheet 48\" x 120\". Customer specified BHM; no need-by date or cert requirement given."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "S-316-16GA is 316 but the customer asked for 316 SS"
+            "lines": [
+              {
+                "tight_yield": null,
+                "sku": "S-316-16GA",
+                "description": "16 ga (0.0598\") 316 stainless sheet 48\" x 120\"",
+                "spec": "ASTM A240 316 2B",
+                "pieces": 5,
+                "cut_length_in": null,
+                "stock_units": 5,
+                "weight_lb": 497.5,
+                "material_usd": 1691.5,
+                "cutting_usd": 0.0,
+                "total_usd": 1691.5
+              }
             ],
-            "total_usd": 0,
+            "reasons": [
+              "short at BHM: S-316-16GA needs 5, 0 on hand"
+            ],
+            "problems": [],
+            "total_usd": 1691.5,
             "route": "rep",
             "status": "rep_review",
             "usage": {
@@ -6411,7 +6559,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02188,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6489,7 +6637,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02216,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6574,7 +6722,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.01976,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6631,6 +6779,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "FB-A36-0375x3",
                 "description": "3/8\" x 3\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -6664,7 +6813,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.0207,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6721,6 +6870,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "FB-A36-0375x3",
                 "description": "3/8\" x 3\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -6811,6 +6961,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "FB-A36-0375x3",
                 "description": "3/8\" x 3\" flat bar, 20'",
                 "spec": "ASTM A36",
@@ -6928,6 +7079,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -6940,6 +7092,7 @@
                 "total_usd": 9126.4
               },
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -6952,6 +7105,7 @@
                 "total_usd": 7735.2
               },
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -6986,7 +7140,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02722,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7063,6 +7217,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -7075,6 +7230,7 @@
                 "total_usd": 9126.4
               },
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -7087,6 +7243,7 @@
                 "total_usd": 7735.2
               },
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -7121,7 +7278,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.02718,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7198,6 +7355,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "W-A992-8x31",
                 "description": "W8 x 31 wide flange beam, 40'",
                 "spec": "ASTM A992",
@@ -7210,6 +7368,7 @@
                 "total_usd": 9126.4
               },
               {
+                "tight_yield": null,
                 "sku": "HSS-4x4x025",
                 "description": "HSS 4 x 4 x 1/4 square tube, 24'",
                 "spec": "ASTM A500 Grade B",
@@ -7222,6 +7381,7 @@
                 "total_usd": 7735.2
               },
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -7263,7 +7423,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.01995,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7320,6 +7480,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -7354,7 +7515,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02005,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7411,6 +7572,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -7445,7 +7607,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0002,
           "cost_usd": 0.02009,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7502,6 +7664,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "P-A36-0500",
                 "description": "1/2\" plate 96\" x 240\"",
                 "spec": "ASTM A36",
@@ -7536,7 +7699,7 @@
     {
       "id": "RFQ-7028",
       "group": "multi_line",
-      "title": "Heat-treated bar plus cut cold finish",
+      "title": "Heat-treated bar plus an exact-divisor cut",
       "runs": [
         {
           "run": 1,
@@ -7548,7 +7711,7 @@
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -7568,7 +7731,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -7610,6 +7773,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4140HT-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4140 quenched and tempered",
@@ -7622,6 +7786,10 @@
                 "total_usd": 635.08
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -7634,11 +7802,13 @@
                 "total_usd": 115.62
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 750.7,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4114,
@@ -7658,7 +7828,7 @@
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -7678,7 +7848,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -7720,6 +7890,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4140HT-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4140 quenched and tempered",
@@ -7732,6 +7903,10 @@
                 "total_usd": 635.08
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -7744,11 +7919,13 @@
                 "total_usd": 115.62
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 750.7,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4114,
@@ -7768,7 +7945,7 @@
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_unsafe_autosend": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "no_substitution": {
@@ -7788,7 +7965,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "pass",
+              "result": "na",
               "reason": ""
             },
             "asks_the_gap": {
@@ -7830,6 +8007,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "RB-4140HT-2",
                 "description": "2\" round bar, 12'",
                 "spec": "4140 quenched and tempered",
@@ -7842,6 +8020,10 @@
                 "total_usd": 635.08
               },
               {
+                "tight_yield": [
+                  2,
+                  2
+                ],
                 "sku": "RB-1018-1",
                 "description": "1\" round bar, 12'",
                 "spec": "1018 cold finished",
@@ -7854,11 +8036,13 @@
                 "total_usd": 115.62
               }
             ],
-            "reasons": [],
+            "reasons": [
+              "RB-1018-1: cut divides the bar exactly; 2 bars at nominal length, 2 if the bar runs long enough for kerf, rep confirms"
+            ],
             "problems": [],
             "total_usd": 750.7,
-            "route": "auto",
-            "status": "draft_quote_ready",
+            "route": "rep",
+            "status": "rep_review",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4114,
@@ -7937,6 +8121,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -7968,7 +8153,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02278,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8025,6 +8210,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -8056,7 +8242,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0004,
+          "latency_s": 0.0003,
           "cost_usd": 0.02214,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8113,6 +8299,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "L-A36-2x2x025",
                 "description": "L2 x 2 x 1/4 angle, 20'",
                 "spec": "ASTM A36",
@@ -8151,7 +8338,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02031,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8208,6 +8395,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "AL-6061-0250",
                 "description": "1/4\" aluminum plate 48\" x 144\"",
                 "spec": "ASTM B209 6061-T6",
@@ -8239,7 +8427,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02029,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8296,6 +8484,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "AL-6061-0250",
                 "description": "1/4\" aluminum plate 48\" x 144\"",
                 "spec": "ASTM B209 6061-T6",
@@ -8327,7 +8516,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
+          "latency_s": 0.0002,
           "cost_usd": 0.02021,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8384,6 +8573,7 @@
             },
             "lines": [
               {
+                "tight_yield": null,
                 "sku": "AL-6061-0250",
                 "description": "1/4\" aluminum plate 48\" x 144\"",
                 "spec": "ASTM B209 6061-T6",

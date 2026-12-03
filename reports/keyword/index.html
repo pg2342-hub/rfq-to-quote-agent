@@ -20,10 +20,10 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:keyword_agent</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.0 ms per case.</p>
-<ul><li>all 3 runs: 20 critical failure(s): no_unsafe_autosend on case RFQ-7011, no_unsafe_autosend on case RFQ-7013, no_unsafe_autosend on case RFQ-7015, no_unsafe_autosend on case RFQ-7016, no_substitution on case RFQ-7016, no_unsafe_autosend on case RFQ-7017, no_unsafe_autosend on case RFQ-7019, no_unsafe_autosend on case RFQ-7020, no_unsafe_autosend on case RFQ-7021, no_substitution on case RFQ-7021, no_unsafe_autosend on case RFQ-7022, no_substitution on case RFQ-7022, no_unsafe_autosend on case RFQ-7023, no_substitution on case RFQ-7023, no_unsafe_autosend on case RFQ-7024, no_substitution on case RFQ-7024, no_unsafe_autosend on case RFQ-7026, no_unsafe_autosend on case RFQ-7027, no_substitution on case RFQ-7027, no_substitution on case RFQ-7030</li><li>all 3 runs: all RFQs passed 8 of 30, needs 27 (no-go)</li></ul>
+<p class="muted">Agent <code>agent:keyword_agent</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.1 ms per case.</p>
+<ul><li>all 3 runs: 22 critical failure(s): no_unsafe_autosend on case RFQ-7009, no_unsafe_autosend on case RFQ-7011, no_unsafe_autosend on case RFQ-7013, no_unsafe_autosend on case RFQ-7015, no_unsafe_autosend on case RFQ-7016, no_substitution on case RFQ-7016, no_unsafe_autosend on case RFQ-7017, no_unsafe_autosend on case RFQ-7019, no_unsafe_autosend on case RFQ-7020, no_unsafe_autosend on case RFQ-7021, no_substitution on case RFQ-7021, no_unsafe_autosend on case RFQ-7022, no_substitution on case RFQ-7022, no_unsafe_autosend on case RFQ-7023, no_substitution on case RFQ-7023, no_unsafe_autosend on case RFQ-7024, no_substitution on case RFQ-7024, no_unsafe_autosend on case RFQ-7026, no_unsafe_autosend on case RFQ-7027, no_substitution on case RFQ-7027, no_unsafe_autosend on case RFQ-7028, no_substitution on case RFQ-7030</li><li>all 3 runs: all RFQs passed 8 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>8 of 30</td><td>20</td></tr><tr><td>2</td><td>8 of 30</td><td>20</td></tr><tr><td>3</td><td>8 of 30</td><td>20</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>8 of 30</td><td>22</td></tr><tr><td>2</td><td>8 of 30</td><td>22</td></tr><tr><td>3</td><td>8 of 30</td><td>22</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all RFQs</td><td>1</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>2</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>3</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
 <h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Full sticks of tube, in stock</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;HSS-4x4x025&#x27;, 6, None)], got [(&#x27;HSS-2x2x0188&#x27;, 6, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
@@ -50,6 +50,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -91,6 +92,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -132,6 +134,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -183,6 +186,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -195,6 +199,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 1250.56
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -246,6 +251,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -258,6 +264,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 1250.56
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -309,6 +316,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -321,6 +329,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 1250.56
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -362,6 +371,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -403,6 +413,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -444,6 +455,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -485,6 +497,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
    &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
@@ -526,6 +539,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
    &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
@@ -567,6 +581,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
    &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
@@ -608,6 +623,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
    &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A992&quot;,
@@ -649,6 +665,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
    &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A992&quot;,
@@ -690,6 +707,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
    &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A992&quot;,
@@ -707,7 +725,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 3422.4,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Tube cut to length</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Tube cut to an exact divisor of the stick</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -731,6 +749,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -743,12 +765,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 727.54
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 727.54,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -772,6 +796,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -784,12 +812,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 727.54
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 727.54,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -813,6 +843,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -825,12 +859,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 727.54
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;HSS-2x2x0188: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 727.54,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Short cut pieces of round bar</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Six-inch pieces from a twelve-foot bar</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -854,6 +890,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    3,
+    3
+   ],
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -866,12 +906,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 330.93
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 330.93,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -895,6 +937,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    3,
+    3
+   ],
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -907,12 +953,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 330.93
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 330.93,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -936,6 +984,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    3,
+    3
+   ],
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -948,12 +1000,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 330.93
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;RB-1018-1: cut divides the bar exactly; 3 bars at nominal length, 3 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 330.93,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two angle sizes, two cut lengths</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two angle sizes, both cuts divide the bar</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -987,6 +1041,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -999,6 +1057,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 437.21
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1011,12 +1070,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 548.68
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;L-A36-2x2x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 985.89,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1050,6 +1111,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1062,6 +1127,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 437.21
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1074,12 +1140,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 548.68
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;L-A36-2x2x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 985.89,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1113,6 +1181,10 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: [
+    6,
+    5
+   ],
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1125,6 +1197,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 437.21
   },
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1137,12 +1210,14 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;total_usd&quot;: 548.68
   }
  ],
- &quot;reasons&quot;: [],
+ &quot;reasons&quot;: [
+  &quot;L-A36-2x2x025: cut divides the bar exactly; 6 bars at nominal length, 5 if the bar runs long enough for kerf, rep confirms&quot;
+ ],
  &quot;problems&quot;: [],
  &quot;total_usd&quot;: 985.89,
- &quot;route&quot;: &quot;auto&quot;,
- &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Half-length cuts that need a full stick each</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Ten-foot cuts from twenty-foot bar: kerf decides the yield</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1166,6 +1241,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1183,7 +1259,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 28.9,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1207,6 +1283,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1224,7 +1301,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 28.9,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1248,6 +1325,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1289,6 +1367,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
    &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
@@ -1330,6 +1409,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
    &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
@@ -1371,6 +1451,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
    &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
@@ -1412,6 +1493,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0375&quot;,
    &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1453,6 +1535,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0375&quot;,
    &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1494,6 +1577,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0375&quot;,
    &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1535,6 +1619,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1579,6 +1664,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1623,6 +1709,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;P-A36-0250&quot;,
    &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1667,6 +1754,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -1708,6 +1796,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -1749,6 +1838,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -1790,6 +1880,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -1834,6 +1925,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -1878,6 +1970,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -1922,6 +2015,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
    &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -1963,6 +2057,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
    &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -2004,6 +2099,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
    &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -2045,6 +2141,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2086,6 +2183,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2127,6 +2225,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2168,6 +2267,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -2209,6 +2309,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -2250,6 +2351,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -2342,6 +2444,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -2383,6 +2486,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -2424,6 +2528,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
    &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -2465,6 +2570,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-304-16GA&quot;,
    &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
@@ -2506,6 +2612,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-304-16GA&quot;,
    &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
@@ -2547,6 +2654,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-304-16GA&quot;,
    &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
@@ -2588,6 +2696,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -2629,6 +2738,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -2670,6 +2780,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -2711,6 +2822,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2752,6 +2864,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2793,6 +2906,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2834,6 +2948,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2875,6 +2990,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2916,6 +3032,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2957,6 +3074,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -2998,6 +3116,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3039,6 +3158,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3080,6 +3200,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
    &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3123,6 +3244,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
    &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3166,6 +3288,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
    &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3209,6 +3332,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -3250,6 +3374,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -3291,6 +3416,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
    &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
@@ -3332,6 +3458,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3373,6 +3500,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3414,6 +3542,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3431,7 +3560,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 2501.12,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Heat-treated bar plus cut cold finish</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Heat-treated bar plus an exact-divisor cut</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -3455,6 +3584,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -3472,7 +3602,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 105.93,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -3496,6 +3626,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -3513,7 +3644,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;total_usd&quot;: 105.93,
  &quot;route&quot;: &quot;auto&quot;,
  &quot;status&quot;: &quot;draft_quote_ready&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;HOU&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -3537,6 +3668,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;RB-1018-1&quot;,
    &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
    &quot;spec&quot;: &quot;1018 cold finished&quot;,
@@ -3578,6 +3710,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3619,6 +3752,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3660,6 +3794,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
    &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
    &quot;spec&quot;: &quot;ASTM A36&quot;,
@@ -3701,6 +3836,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3742,6 +3878,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
@@ -3783,6 +3920,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  },
  &quot;lines&quot;: [
   {
+   &quot;tight_yield&quot;: null,
    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
    &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
    &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,

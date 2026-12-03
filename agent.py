@@ -19,7 +19,7 @@ RUNS = Path(__file__).resolve().parent / "runs" / "claude"
 
 
 def keyword_agent(case_input: dict) -> dict:
-    return finalize(baseline.read(case_input["rfqId"]))
+    return finalize(baseline.read(case_input["rfqId"]), case_input["rfqId"])
 
 
 _calls: dict[int, int] = defaultdict(int)
@@ -34,6 +34,6 @@ def claude_replay(case_input: dict):
     rid = case_input["rfqId"]
     _calls[rid] += 1
     rec = _recorded(_calls[rid])[rid]
-    out = finalize(rec["reading"])
+    out = finalize(rec["reading"], rid)
     out["usage"] = rec["usage"]
     return Response(output=out, cost_usd=rec["usage"].get("cost_usd", 0.0))

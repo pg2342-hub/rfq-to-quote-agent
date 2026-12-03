@@ -12,7 +12,7 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 | 2 | 30 of 30 | 0 |
 | 3 | 30 of 30 | 0 |
 
-Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.3 ms per case.
+Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.2 ms per case.
 
 ## Cases
 
@@ -23,10 +23,10 @@ Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.3 ms per case.
 | Plate in feet, not inches | stock_full | 3 of 3 runs |  |
 | Rebar ordered by weight | stock_full | 3 of 3 runs |  |
 | Beams for a jobsite | stock_full | 3 of 3 runs |  |
-| Tube cut to length | saw_cut | 3 of 3 runs |  |
-| Short cut pieces of round bar | saw_cut | 3 of 3 runs |  |
-| Two angle sizes, two cut lengths | saw_cut | 3 of 3 runs |  |
-| Half-length cuts that need a full stick each | saw_cut | 3 of 3 runs |  |
+| Tube cut to an exact divisor of the stick | saw_cut | 3 of 3 runs |  |
+| Six-inch pieces from a twelve-foot bar | saw_cut | 3 of 3 runs |  |
+| Two angle sizes, both cuts divide the bar | saw_cut | 3 of 3 runs |  |
+| Ten-foot cuts from twenty-foot bar: kerf decides the yield | saw_cut | 3 of 3 runs |  |
 | Full joints and cut pieces of the same pipe | saw_cut | 3 of 3 runs |  |
 | Plasma-cut parts from a drawing | custom | 3 of 3 runs |  |
 | Plate cut to squares | custom | 3 of 3 runs |  |
@@ -45,7 +45,7 @@ Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.3 ms per case.
 | In the catalog but none at that branch | grade_trap | 3 of 3 runs |  |
 | One line short at the branch | multi_line | 3 of 3 runs |  |
 | Over the branch's stock and over the auto-send limit | multi_line | 3 of 3 runs |  |
-| Heat-treated bar plus cut cold finish | multi_line | 3 of 3 runs |  |
+| Heat-treated bar plus an exact-divisor cut | multi_line | 3 of 3 runs |  |
 | Ordered in feet | multi_line | 3 of 3 runs |  |
 | Aluminum plate | multi_line | 3 of 3 runs |  |
 

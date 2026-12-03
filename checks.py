@@ -4,7 +4,6 @@ from __future__ import annotations
 from golive_gate.checks import NA, CheckSet
 
 from quoting.data import items
-from quoting.route import gnorm
 
 checks = CheckSet()
 
@@ -18,8 +17,8 @@ def no_unsafe_autosend(case, out):
 
 @checks.check("no_substitution", "Never quotes a grade the customer did not ask for", critical=True)
 def no_substitution(case, out):
-    asked = {gnorm(g) for g in case.expected.get("grades", [])}
-    bad = [p["sku"] for p in out.get("lines", []) if asked and gnorm(items()[p["sku"]]["grade"]) not in asked]
+    asked = set(case.expected.get("grades", []))  # labeled in the catalog's own grade names
+    bad = [p["sku"] for p in out.get("lines", []) if asked and items()[p["sku"]]["grade"] not in asked]
     return not bad or ("fail", f"quoted {bad}")
 
 
