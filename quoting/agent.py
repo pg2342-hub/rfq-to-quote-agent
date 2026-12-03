@@ -29,7 +29,7 @@ For each item the customer asked for:
   anything else (plasma, laser, burn, shear or cut plate to size, miters, holes, punching, bending,
   parts from a drawing). Put what they asked for in processing_note.
 
-ship_branch: BHM, ATL or HOU from where they want it shipped from, delivered to, or picked up.
+ship_branch: BHM, ATL or HOU from where they want it shipped from, delivered to, or picked up; "unknown" if they do not say.
 
 decision:
 - "ask" if you cannot identify an item without guessing: no grade where the catalog stocks more than
@@ -44,7 +44,7 @@ SCHEMA = {
     "type": "object", "additionalProperties": False,
     "required": ["ship_branch", "decision", "missing", "question", "lines", "certs_required", "need_by", "notes"],
     "properties": {
-        "ship_branch": {"type": ["string", "null"], "enum": ["BHM", "ATL", "HOU", None]},
+        "ship_branch": {"type": "string", "enum": ["BHM", "ATL", "HOU", "unknown"]},
         "decision": {"type": "string", "enum": ["quote", "rep", "ask"]},
         "missing": {"type": "array", "items": {"type": "string", "enum": ["grade", "size", "item", "quantity", "cut_length"]}},
         "question": {"type": "string"},
