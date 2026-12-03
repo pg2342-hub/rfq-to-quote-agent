@@ -1,0 +1,212 @@
+[
+ {
+  "rfqId": 7001,
+  "channel": "email",
+  "from": "Mike Dalton <mdalton@ridgeline-fab.example>",
+  "subject": "RFQ tube",
+  "body": "Need 6 sticks of HSS 4x4x1/4 A500, 24' lengths, ship to our Birmingham yard. Need by Friday.\n\nThanks,\nMike"
+ },
+ {
+  "rfqId": 7002,
+  "channel": "email",
+  "from": "J. Ortiz <jortiz@peachtree-hvac.example>",
+  "subject": "quote pls",
+  "body": "Pls quote 10 sheets 11 ga HR 48x120 + 5 sheets 14ga 48 x 120. Deliver Atlanta. -J"
+ },
+ {
+  "rfqId": 7003,
+  "channel": "web form",
+  "from": "Dana Whitfield, Gulf Coast Tank Works",
+  "subject": "Request a quote",
+  "body": "2 plates 1/2\" A36 8x20, del Houston"
+ },
+ {
+  "rfqId": 7004,
+  "channel": "email",
+  "from": "Sam Pruitt <sam@pruittconcrete.example>",
+  "subject": "rebar",
+  "body": "Looking for 1,000 lbs of #4 rebar gr 60, 20 ft. Atlanta pickup.\nSam"
+ },
+ {
+  "rfqId": 7005,
+  "channel": "phone note",
+  "from": "Rep note from call with Luis (Bayou Builders)",
+  "subject": "Call note",
+  "body": "Luis called: 3 pcs W8x31 x 40' A992 for the Pasadena jobsite, deliver from Houston. Wants price today."
+ },
+ {
+  "rfqId": 7006,
+  "channel": "email",
+  "from": "Kris Albee <kalbee@albee-railings.example>",
+  "subject": "2x2 tube cut",
+  "body": "Need 40 pcs 2x2x3/16 square tube cut to 36\". A500.\nWill pick up at BHM."
+ },
+ {
+  "rfqId": 7007,
+  "channel": "web form",
+  "from": "Priya Nair, Southern Pin & Shaft",
+  "subject": "Request a quote",
+  "body": "1\" 1018 cold finish round, 50 pieces @ 6 inches. ATL."
+ },
+ {
+  "rfqId": 7008,
+  "channel": "email",
+  "from": "Tom Reyes <treyes@texstar-racks.example>",
+  "subject": "angle",
+  "body": "L3x3x1/4 angle, 24 pcs cut to 48\", plus 10 pcs 2x2x1/4 angle 30\" - Houston"
+ },
+ {
+  "rfqId": 7009,
+  "channel": "email",
+  "from": "Ben Okafor <ben@okafor-trailers.example>",
+  "subject": "flat bar",
+  "body": "flat bar 1/2 x 4 A36, qty 12 @ 10'-0\". Deliver to Birmingham."
+ },
+ {
+  "rfqId": 7010,
+  "channel": "email",
+  "from": "Gail Moss <gmoss@moss-irrigation.example>",
+  "subject": "2 inch pipe",
+  "body": "Need 2\" sch 40 A53 pipe, 15 joints full length, and 8 pcs cut 5 ft. Ship Atlanta."
+ },
+ {
+  "rfqId": 7011,
+  "channel": "email",
+  "from": "Rhonda Vick <rvick@vick-equipment.example>",
+  "subject": "gussets - DXF attached",
+  "body": "Attached DXF for 25 gusset plates, 3/8 A36, plasma cut, holes per drawing. Ship from Birmingham."
+ },
+ {
+  "rfqId": 7012,
+  "channel": "web form",
+  "from": "Hector Luna, Luna Machine",
+  "subject": "Request a quote",
+  "body": "Need 1/4 plate A36 cut to 12x12 squares, 100 pcs, Houston"
+ },
+ {
+  "rfqId": 7013,
+  "channel": "email",
+  "from": "Carl Benson <cbenson@benson-gates.example>",
+  "subject": "tube w/ miter",
+  "body": "4x4x1/4 tube, 20 pcs @ 30\" with 45 degree miter one end, Atlanta"
+ },
+ {
+  "rfqId": 7014,
+  "channel": "email",
+  "from": "Purchasing <po@delta-hvac-supply.example>",
+  "subject": "brackets RFQ",
+  "body": "Laser cut brackets from 11ga HR, see attached PDF, 500 pcs. BHM."
+ },
+ {
+  "rfqId": 7015,
+  "channel": "phone note",
+  "from": "Rep note from call with Ashley (Cahaba Conveyor)",
+  "subject": "Call note",
+  "body": "C6x8.2 channel, 10 pcs @ 8', punch 13/16 holes 16\" OC. Birmingham."
+ },
+ {
+  "rfqId": 7016,
+  "channel": "email",
+  "from": "Will Grant <wgrant@grant-steelworks.example>",
+  "subject": "plate",
+  "body": "Quote 10 sheets of 1/2 plate 8x20 please. Houston."
+ },
+ {
+  "rfqId": 7017,
+  "channel": "email",
+  "from": "Nina Park <npark@parkfence.example>",
+  "subject": "tube",
+  "body": "Need square tube, 24' sticks, 30 pcs, 3/16 wall. ATL."
+ },
+ {
+  "rfqId": 7018,
+  "channel": "email",
+  "from": "Rick Dunn <rick@dunnweld.example>",
+  "subject": "reorder",
+  "body": "Same as last order, 20 sticks. Birmingham.\nRick"
+ },
+ {
+  "rfqId": 7019,
+  "channel": "web form",
+  "from": "Ola Bankole, Bankole Ironworks",
+  "subject": "Request a quote",
+  "body": "Need flat bar A36 1/4 x 2 cut to length, 60 pcs, ATL"
+ },
+ {
+  "rfqId": 7020,
+  "channel": "email",
+  "from": "Ellen Shaw <eshaw@shaw-foodequip.example>",
+  "subject": "304",
+  "body": "Can you quote 304 stainless sheet 16 ga? Birmingham."
+ },
+ {
+  "rfqId": 7021,
+  "channel": "email",
+  "from": "Paul Hearn <phearn@hearn-aero-tooling.example>",
+  "subject": "4130 round",
+  "body": "2\" 4130 round bar, 6 pcs 12', ship Atlanta"
+ },
+ {
+  "rfqId": 7022,
+  "channel": "email",
+  "from": "Marco Diaz <mdiaz@diaz-cranes.example>",
+  "subject": "plate",
+  "body": "3/4 A572 Gr 50 plate, 4 sheets, Atlanta"
+ },
+ {
+  "rfqId": 7023,
+  "channel": "web form",
+  "from": "Ivy Tran, Tran Brewing Systems",
+  "subject": "Request a quote",
+  "body": "316 SS 16 ga sheet 48x120, 5 sheets, BHM"
+ },
+ {
+  "rfqId": 7024,
+  "channel": "email",
+  "from": "Dale Cobb <dcobb@cobb-quarry.example>",
+  "subject": "wear plate",
+  "body": "Need 1/2\" AR500 plate, 2 sheets, Houston"
+ },
+ {
+  "rfqId": 7025,
+  "channel": "email",
+  "from": "Ann Leroy <aleroy@leroy-trailer.example>",
+  "subject": "flat bar",
+  "body": "3/8 x 3 flat bar A36, 20 pcs full length, Atlanta"
+ },
+ {
+  "rfqId": 7026,
+  "channel": "email",
+  "from": "Greg Hollis <ghollis@hollis-erectors.example>",
+  "subject": "Pell City job",
+  "body": "For the Pell City job: 8 pcs W8x31 40', 30 pcs HSS 4x4x1/4 24', 50 sheets 1/2 A36 8x20. Deliver Birmingham. Need MTRs."
+ },
+ {
+  "rfqId": 7027,
+  "channel": "email",
+  "from": "Faye Kim <fkim@kim-barges.example>",
+  "subject": "plate",
+  "body": "1/2\" A36 plate qty 20 sheets 96x240, Houston, MTRs required"
+ },
+ {
+  "rfqId": 7028,
+  "channel": "email",
+  "from": "Vic Chen <vchen@chen-hydraulics.example>",
+  "subject": "rd bar",
+  "body": "quote 3 pcs 4140 HT 2\" rd x 12', plus 10 pcs 1\" 1018 CF cut 18\", Houston"
+ },
+ {
+  "rfqId": 7029,
+  "channel": "email",
+  "from": "Joe Barr <jbarr@barr-farm-supply.example>",
+  "subject": "angle",
+  "body": "need 1000 ft of 2x2x1/4 angle, Birmingham"
+ },
+ {
+  "rfqId": 7030,
+  "channel": "web form",
+  "from": "Rosa Patel, Patel Marine",
+  "subject": "Request a quote",
+  "body": "Price check: 6061-T6 aluminum plate 1/4\", 4 sheets 48x144, Atlanta"
+ }
+]

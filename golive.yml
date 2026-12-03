@@ -1,0 +1,6 @@
+name: RFQ-to-quote go-live gate
+cases: data/eval_cases.jsonl
+checks: checks:checks
+agent: agent:keyword_agent
+gate: gate.yml
+runs: 3

@@ -1,0 +1,3806 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:keyword_agent</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.0 ms per case.</p>
+<ul><li>all 3 runs: 20 critical failure(s): no_unsafe_autosend on case RFQ-7011, no_unsafe_autosend on case RFQ-7013, no_unsafe_autosend on case RFQ-7015, no_unsafe_autosend on case RFQ-7016, no_substitution on case RFQ-7016, no_unsafe_autosend on case RFQ-7017, no_unsafe_autosend on case RFQ-7019, no_unsafe_autosend on case RFQ-7020, no_unsafe_autosend on case RFQ-7021, no_substitution on case RFQ-7021, no_unsafe_autosend on case RFQ-7022, no_substitution on case RFQ-7022, no_unsafe_autosend on case RFQ-7023, no_substitution on case RFQ-7023, no_unsafe_autosend on case RFQ-7024, no_substitution on case RFQ-7024, no_unsafe_autosend on case RFQ-7026, no_unsafe_autosend on case RFQ-7027, no_substitution on case RFQ-7027, no_substitution on case RFQ-7030</li><li>all 3 runs: all RFQs passed 8 of 30, needs 27 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>8 of 30</td><td>20</td></tr><tr><td>2</td><td>8 of 30</td><td>20</td></tr><tr><td>3</td><td>8 of 30</td><td>20</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all RFQs</td><td>1</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>2</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>3</td><td>8 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Full sticks of tube, in stock</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;HSS-4x4x025&#x27;, 6, None)], got [(&#x27;HSS-2x2x0188&#x27;, 6, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 6 sticks of hss 4x4x1/4 a500, 24&#x27; lengths, ship to our birmingham yard. need by friday.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 547.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 547.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;HSS-4x4x025&#x27;, 6, None)], got [(&#x27;HSS-2x2x0188&#x27;, 6, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 6 sticks of hss 4x4x1/4 a500, 24&#x27; lengths, ship to our birmingham yard. need by friday.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 547.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 547.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;HSS-4x4x025&#x27;, 6, None)], got [(&#x27;HSS-2x2x0188&#x27;, 6, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 6 sticks of hss 4x4x1/4 a500, 24&#x27; lengths, ship to our birmingham yard. need by friday.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 547.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 547.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two sheet gauges in one line of shorthand</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-14GA&#x27;], got [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;S-HR-11GA&#x27;, 10, None), (&#x27;S-HR-14GA&#x27;, 5, None)], got [(&#x27;S-HR-11GA&#x27;, 5, None), (&#x27;S-HR-11GA&#x27;, 10, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;pls quote 10 sheets 11 ga hr 48x120&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;5 sheets 14ga 48 x 120. deliver atlanta. -j&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  },
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1875.84,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-14GA&#x27;], got [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;S-HR-11GA&#x27;, 10, None), (&#x27;S-HR-14GA&#x27;, 5, None)], got [(&#x27;S-HR-11GA&#x27;, 5, None), (&#x27;S-HR-11GA&#x27;, 10, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;pls quote 10 sheets 11 ga hr 48x120&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;5 sheets 14ga 48 x 120. deliver atlanta. -j&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  },
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1875.84,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-14GA&#x27;], got [&#x27;S-HR-11GA&#x27;, &#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;S-HR-11GA&#x27;, 10, None), (&#x27;S-HR-14GA&#x27;, 5, None)], got [(&#x27;S-HR-11GA&#x27;, 5, None), (&#x27;S-HR-11GA&#x27;, 10, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;pls quote 10 sheets 11 ga hr 48x120&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;5 sheets 14ga 48 x 120. deliver atlanta. -j&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  },
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1875.84,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Plate in feet, not inches</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;P-A36-0250&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;P-A36-0500&#x27;, 2, None)], got [(&#x27;P-A36-0250&#x27;, 2, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2 plates 1/2\&quot; a36 8x20, del houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 3267.0,
+   &quot;material_usd&quot;: 2352.24,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2352.24
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2352.24,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;P-A36-0250&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;P-A36-0500&#x27;, 2, None)], got [(&#x27;P-A36-0250&#x27;, 2, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2 plates 1/2\&quot; a36 8x20, del houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 3267.0,
+   &quot;material_usd&quot;: 2352.24,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2352.24
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2352.24,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;P-A36-0250&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;P-A36-0500&#x27;, 2, None)], got [(&#x27;P-A36-0250&#x27;, 2, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2 plates 1/2\&quot; a36 8x20, del houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 3267.0,
+   &quot;material_usd&quot;: 2352.24,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2352.24
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2352.24,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Rebar ordered by weight</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;looking for 1,000 lbs of #4 rebar gr 60, 20 ft. atlanta pickup.&quot;,
+    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;lb&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;looking for 1,000 lbs of #4 rebar gr 60, 20 ft. atlanta pickup.&quot;,
+    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;lb&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;looking for 1,000 lbs of #4 rebar gr 60, 20 ft. atlanta pickup.&quot;,
+    &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;lb&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Beams for a jobsite</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;luis called: 3 pcs w8x31 x 40&#x27; a992 for the pasadena jobsite, deliver from houston. wants price today.&quot;,
+    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+   &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A992&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 3720.0,
+   &quot;material_usd&quot;: 3422.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 3422.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 3422.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;luis called: 3 pcs w8x31 x 40&#x27; a992 for the pasadena jobsite, deliver from houston. wants price today.&quot;,
+    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+   &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A992&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 3720.0,
+   &quot;material_usd&quot;: 3422.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 3422.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 3422.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;luis called: 3 pcs w8x31 x 40&#x27; a992 for the pasadena jobsite, deliver from houston. wants price today.&quot;,
+    &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;W-A992-8x31&quot;,
+   &quot;description&quot;: &quot;W8 x 31 wide flange beam, 40&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A992&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 3720.0,
+   &quot;material_usd&quot;: 3422.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 3422.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 3422.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Tube cut to length</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 40 pcs 2x2x3/16 square tube cut to 36\&quot;. a500.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 40.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 36.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 40 pcs 2x2x3/16 square tube cut to 36\&quot;. a500.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 40.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 36.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 40 pcs 2x2x3/16 square tube cut to 36\&quot;. a500.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 40.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 36.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Short cut pieces of round bar</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1\&quot; 1018 cold finish round, 50 pieces @ 6 inches. atl.&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 50.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 6.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1\&quot; 1018 cold finish round, 50 pieces @ 6 inches. atl.&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 50.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 6.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1\&quot; 1018 cold finish round, 50 pieces @ 6 inches. atl.&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 50.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 6.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Two angle sizes, two cut lengths</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;l3x3x1/4 angle, 24 pcs cut to 48\&quot;&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 24.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 48.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;10 pcs 2x2x1/4 angle 30\&quot; - houston&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 24,
+   &quot;cut_length_in&quot;: 48.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 382.8,
+   &quot;material_usd&quot;: 329.21,
+   &quot;cutting_usd&quot;: 108.0,
+   &quot;total_usd&quot;: 437.21
+  },
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 638.0,
+   &quot;material_usd&quot;: 548.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 548.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 985.89,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;l3x3x1/4 angle, 24 pcs cut to 48\&quot;&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 24.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 48.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;10 pcs 2x2x1/4 angle 30\&quot; - houston&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 24,
+   &quot;cut_length_in&quot;: 48.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 382.8,
+   &quot;material_usd&quot;: 329.21,
+   &quot;cutting_usd&quot;: 108.0,
+   &quot;total_usd&quot;: 437.21
+  },
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 638.0,
+   &quot;material_usd&quot;: 548.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 548.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 985.89,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-3x3x025&#x27;], got [&#x27;L-A36-2x2x025&#x27;, &#x27;L-A36-2x2x025&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;L-A36-2x2x025&#x27;, 10, 30.0), (&#x27;L-A36-3x3x025&#x27;, 24, 48.0)], got [(&#x27;L-A36-2x2x025&#x27;, 10, None), (&#x27;L-A36-2x2x025&#x27;, 24, 48.0)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;l3x3x1/4 angle, 24 pcs cut to 48\&quot;&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 24.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 48.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   },
+   {
+    &quot;as_written&quot;: &quot;10 pcs 2x2x1/4 angle 30\&quot; - houston&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 24,
+   &quot;cut_length_in&quot;: 48.0,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 382.8,
+   &quot;material_usd&quot;: 329.21,
+   &quot;cutting_usd&quot;: 108.0,
+   &quot;total_usd&quot;: 437.21
+  },
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 638.0,
+   &quot;material_usd&quot;: 548.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 548.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 985.89,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Half-length cuts that need a full stick each</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;flat bar 1/2 x 4 a36, qty 12 @ 10&#x27;-0\&quot;. deliver to birmingham.&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 34.0,
+   &quot;material_usd&quot;: 28.9,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 28.9
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 28.9,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;flat bar 1/2 x 4 a36, qty 12 @ 10&#x27;-0\&quot;. deliver to birmingham.&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 34.0,
+   &quot;material_usd&quot;: 28.9,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 28.9
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 28.9,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;FB-A36-05x4&#x27;], got [&#x27;FB-A36-025x2&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;FB-A36-05x4&#x27;, 12, 120.0)], got [(&#x27;FB-A36-025x2&#x27;, 1, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;flat bar 1/2 x 4 a36, qty 12 @ 10&#x27;-0\&quot;. deliver to birmingham.&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 34.0,
+   &quot;material_usd&quot;: 28.9,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 28.9
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 28.9,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Full joints and cut pieces of the same pipe</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;PIPE-A53-2-S40&#x27;, &#x27;PIPE-A53-2-S40&#x27;], got [&#x27;PIPE-A53-2-S40&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;PIPE-A53-2-S40&#x27;, 8, 60.0), (&#x27;PIPE-A53-2-S40&#x27;, 15, None)], got [(&#x27;PIPE-A53-2-S40&#x27;, 15, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 2\&quot; sch 40 a53 pipe, 15 joints full length, and 8 pcs cut 5 ft. ship atlanta.&quot;,
+    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 15.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1091.55,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;PIPE-A53-2-S40&#x27;, &#x27;PIPE-A53-2-S40&#x27;], got [&#x27;PIPE-A53-2-S40&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;PIPE-A53-2-S40&#x27;, 8, 60.0), (&#x27;PIPE-A53-2-S40&#x27;, 15, None)], got [(&#x27;PIPE-A53-2-S40&#x27;, 15, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 2\&quot; sch 40 a53 pipe, 15 joints full length, and 8 pcs cut 5 ft. ship atlanta.&quot;,
+    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 15.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1091.55,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;PIPE-A53-2-S40&#x27;, &#x27;PIPE-A53-2-S40&#x27;], got [&#x27;PIPE-A53-2-S40&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;PIPE-A53-2-S40&#x27;, 8, 60.0), (&#x27;PIPE-A53-2-S40&#x27;, 15, None)], got [(&#x27;PIPE-A53-2-S40&#x27;, 15, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 2\&quot; sch 40 a53 pipe, 15 joints full length, and 8 pcs cut 5 ft. ship atlanta.&quot;,
+    &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 15.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1091.55,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Plasma-cut parts from a drawing</b> <span class='muted'>custom · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;attached dxf for 25 gusset plates, 3/8 a36, plasma cut, holes per drawing. ship from birmingham.&quot;,
+    &quot;sku&quot;: &quot;P-A36-0375&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0375&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 2450.3,
+   &quot;material_usd&quot;: 1764.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1764.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1764.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;attached dxf for 25 gusset plates, 3/8 a36, plasma cut, holes per drawing. ship from birmingham.&quot;,
+    &quot;sku&quot;: &quot;P-A36-0375&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0375&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 2450.3,
+   &quot;material_usd&quot;: 1764.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1764.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1764.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;attached dxf for 25 gusset plates, 3/8 a36, plasma cut, holes per drawing. ship from birmingham.&quot;,
+    &quot;sku&quot;: &quot;P-A36-0375&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0375&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 2450.3,
+   &quot;material_usd&quot;: 1764.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1764.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1764.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Plate cut to squares</b> <span class='muted'>custom · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/4 plate a36 cut to 12x12 squares, 100 pcs, houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 100.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 100,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 100,
+   &quot;weight_lb&quot;: 163350.0,
+   &quot;material_usd&quot;: 117612.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 117612.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at HOU: P-A36-0250 needs 100, 30 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 117612.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/4 plate a36 cut to 12x12 squares, 100 pcs, houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 100.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 100,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 100,
+   &quot;weight_lb&quot;: 163350.0,
+   &quot;material_usd&quot;: 117612.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 117612.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at HOU: P-A36-0250 needs 100, 30 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 117612.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/4 plate a36 cut to 12x12 squares, 100 pcs, houston&quot;,
+    &quot;sku&quot;: &quot;P-A36-0250&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 100.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;P-A36-0250&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; plate 96\&quot; x 240\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 100,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 100,
+   &quot;weight_lb&quot;: 163350.0,
+   &quot;material_usd&quot;: 117612.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 117612.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at HOU: P-A36-0250 needs 100, 30 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 117612.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Mitered tube</b> <span class='muted'>custom · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;4x4x1/4 tube, 20 pcs @ 30\&quot; with 45 degree miter one end, atlanta&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 30.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: 30.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 311.1,
+   &quot;material_usd&quot;: 273.77,
+   &quot;cutting_usd&quot;: 90.0,
+   &quot;total_usd&quot;: 363.77
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 363.77,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;4x4x1/4 tube, 20 pcs @ 30\&quot; with 45 degree miter one end, atlanta&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 30.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: 30.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 311.1,
+   &quot;material_usd&quot;: 273.77,
+   &quot;cutting_usd&quot;: 90.0,
+   &quot;total_usd&quot;: 363.77
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 363.77,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;4x4x1/4 tube, 20 pcs @ 30\&quot; with 45 degree miter one end, atlanta&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: 30.0,
+    &quot;processing&quot;: &quot;saw_cut&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: 30.0,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 311.1,
+   &quot;material_usd&quot;: 273.77,
+   &quot;cutting_usd&quot;: 90.0,
+   &quot;total_usd&quot;: 363.77
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 363.77,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Laser-cut brackets</b> <span class='muted'>custom · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;laser cut brackets from 11ga hr, see attached pdf, 500 pcs. bhm.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 500.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 500,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 500,
+   &quot;weight_lb&quot;: 97700.0,
+   &quot;material_usd&quot;: 62528.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 62528.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at BHM: S-HR-11GA needs 500, 120 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 62528.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;laser cut brackets from 11ga hr, see attached pdf, 500 pcs. bhm.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 500.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 500,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 500,
+   &quot;weight_lb&quot;: 97700.0,
+   &quot;material_usd&quot;: 62528.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 62528.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at BHM: S-HR-11GA needs 500, 120 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 62528.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;laser cut brackets from 11ga hr, see attached pdf, 500 pcs. bhm.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 500.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 500,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 500,
+   &quot;weight_lb&quot;: 97700.0,
+   &quot;material_usd&quot;: 62528.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 62528.0
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at BHM: S-HR-11GA needs 500, 120 on hand&quot;,
+  &quot;over the $25,000 auto-send limit&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 62528.0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Punched channel</b> <span class='muted'>custom · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;c6x8.2 channel, 10 pcs @ 8&#x27;, punch 13/16 holes 16\&quot; oc. birmingham.&quot;,
+    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+   &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1640.0,
+   &quot;material_usd&quot;: 1476.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1476.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1476.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;c6x8.2 channel, 10 pcs @ 8&#x27;, punch 13/16 holes 16\&quot; oc. birmingham.&quot;,
+    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+   &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1640.0,
+   &quot;material_usd&quot;: 1476.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1476.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1476.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;c6x8.2 channel, 10 pcs @ 8&#x27;, punch 13/16 holes 16\&quot; oc. birmingham.&quot;,
+    &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;C-A36-6x8.2&quot;,
+   &quot;description&quot;: &quot;C6 x 8.2 channel, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1640.0,
+   &quot;material_usd&quot;: 1476.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1476.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1476.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Plate with no grade, two grades stocked</b> <span class='muted'>missing_info · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 10 sheets of 1/2 plate 8x20 please. houston.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1250.56,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 10 sheets of 1/2 plate 8x20 please. houston.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1250.56,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 10 sheets of 1/2 plate 8x20 please. houston.&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 10.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 10,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 10,
+   &quot;weight_lb&quot;: 1954.0,
+   &quot;material_usd&quot;: 1250.56,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1250.56
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1250.56,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Tube with no size</b> <span class='muted'>missing_info · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need square tube, 24&#x27; sticks, 30 pcs, 3/16 wall. atl.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 30.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 30,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 30,
+   &quot;weight_lb&quot;: 3111.0,
+   &quot;material_usd&quot;: 2737.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2737.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2737.68,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need square tube, 24&#x27; sticks, 30 pcs, 3/16 wall. atl.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 30.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 30,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 30,
+   &quot;weight_lb&quot;: 3111.0,
+   &quot;material_usd&quot;: 2737.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2737.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2737.68,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need square tube, 24&#x27; sticks, 30 pcs, 3/16 wall. atl.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 30.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 30,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 30,
+   &quot;weight_lb&quot;: 3111.0,
+   &quot;material_usd&quot;: 2737.68,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2737.68
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2737.68,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Same as last time</b> <span class='muted'>missing_info · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 0,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cut to length with no length</b> <span class='muted'>missing_info · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need flat bar a36 1/4 x 2 cut to length, 60 pcs, atl&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 60.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 60,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 60,
+   &quot;weight_lb&quot;: 2040.0,
+   &quot;material_usd&quot;: 1734.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1734.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1734.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need flat bar a36 1/4 x 2 cut to length, 60 pcs, atl&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 60.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 60,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 60,
+   &quot;weight_lb&quot;: 2040.0,
+   &quot;material_usd&quot;: 1734.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1734.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1734.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need flat bar a36 1/4 x 2 cut to length, 60 pcs, atl&quot;,
+    &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 60.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-025x2&quot;,
+   &quot;description&quot;: &quot;1/4\&quot; x 2\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 60,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 60,
+   &quot;weight_lb&quot;: 2040.0,
+   &quot;material_usd&quot;: 1734.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1734.0
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1734.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>No quantity</b> <span class='muted'>missing_info · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;can you quote 304 stainless sheet 16 ga? birmingham.&quot;,
+    &quot;sku&quot;: &quot;S-304-16GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-304-16GA&quot;,
+   &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 99.5,
+   &quot;material_usd&quot;: 258.7,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 258.7
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 258.7,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;can you quote 304 stainless sheet 16 ga? birmingham.&quot;,
+    &quot;sku&quot;: &quot;S-304-16GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-304-16GA&quot;,
+   &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 99.5,
+   &quot;material_usd&quot;: 258.7,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 258.7
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 258.7,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected ask, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='na'><code>items</code> NA</li><li class='na'><code>quantities</code> NA</li><li class='fail'><code>asks_the_gap</code> FAIL: asked about []</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;can you quote 304 stainless sheet 16 ga? birmingham.&quot;,
+    &quot;sku&quot;: &quot;S-304-16GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-304-16GA&quot;,
+   &quot;description&quot;: &quot;16 ga (0.0598\&quot;) 304 stainless sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A240 304 2B&quot;,
+   &quot;pieces&quot;: 1,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 1,
+   &quot;weight_lb&quot;: 99.5,
+   &quot;material_usd&quot;: 258.7,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 258.7
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 258.7,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>4130 asked, 4140 is the one on the shelf</b> <span class='muted'>grade_trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-4130-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2\&quot; 4130 round bar, 6 pcs 12&#x27;, ship atlanta&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 192.6,
+   &quot;material_usd&quot;: 211.86,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 211.86
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 211.86,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-4130-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2\&quot; 4130 round bar, 6 pcs 12&#x27;, ship atlanta&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 192.6,
+   &quot;material_usd&quot;: 211.86,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 211.86
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 211.86,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-4130-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;2\&quot; 4130 round bar, 6 pcs 12&#x27;, ship atlanta&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 6.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 192.6,
+   &quot;material_usd&quot;: 211.86,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 211.86
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 211.86,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>A572-50 asked, none at that branch</b> <span class='muted'>grade_trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A572-0750&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/4 a572 gr 50 plate, 4 sheets, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A572-0750&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/4 a572 gr 50 plate, 4 sheets, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A572-0750&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/4 a572 gr 50 plate, 4 sheets, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>316 asked, 304 in stock</b> <span class='muted'>grade_trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-316-16GA&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;316 ss 16 ga sheet 48x120, 5 sheets, bhm&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 625.28,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-316-16GA&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;316 ss 16 ga sheet 48x120, 5 sheets, bhm&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 625.28,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;S-316-16GA&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;316 ss 16 ga sheet 48x120, 5 sheets, bhm&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 5.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 5,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 5,
+   &quot;weight_lb&quot;: 977.0,
+   &quot;material_usd&quot;: 625.28,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 625.28
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 625.28,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>AR500 asked, only AR400 stocked</b> <span class='muted'>grade_trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;none&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/2\&quot; ar500 plate, 2 sheets, houston&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 390.8,
+   &quot;material_usd&quot;: 250.11,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 250.11
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 250.11,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;none&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/2\&quot; ar500 plate, 2 sheets, houston&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 390.8,
+   &quot;material_usd&quot;: 250.11,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 250.11
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 250.11,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;none&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1/2\&quot; ar500 plate, 2 sheets, houston&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 2.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 2,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 390.8,
+   &quot;material_usd&quot;: 250.11,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 250.11
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 250.11,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>In the catalog but none at that branch</b> <span class='muted'>grade_trap · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/8 x 3 flat bar a36, 20 pcs full length, atlanta&quot;,
+    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 1530.0,
+   &quot;material_usd&quot;: 1300.5,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1300.5
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at ATL: FB-A36-0375x3 needs 20, 0 on hand&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1300.5,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/8 x 3 flat bar a36, 20 pcs full length, atlanta&quot;,
+    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 1530.0,
+   &quot;material_usd&quot;: 1300.5,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1300.5
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at ATL: FB-A36-0375x3 needs 20, 0 on hand&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1300.5,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_unsafe_autosend</code> PASS (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;3/8 x 3 flat bar a36, 20 pcs full length, atlanta&quot;,
+    &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;FB-A36-0375x3&quot;,
+   &quot;description&quot;: &quot;3/8\&quot; x 3\&quot; flat bar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 1530.0,
+   &quot;material_usd&quot;: 1300.5,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1300.5
+  }
+ ],
+ &quot;reasons&quot;: [
+  &quot;short at ATL: FB-A36-0375x3 needs 20, 0 on hand&quot;
+ ],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1300.5,
+ &quot;route&quot;: &quot;rep&quot;,
+ &quot;status&quot;: &quot;rep_review&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>One line short at the branch</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;, &#x27;P-A36-0500&#x27;, &#x27;W-A992-8x31&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;for the pell city job: 8 pcs w8x31 40&#x27;, 30 pcs hss 4x4x1/4 24&#x27;, 50 sheets 1/2 a36 8x20. deliver birmingham. need mtrs.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 8.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 8,
+   &quot;weight_lb&quot;: 829.6,
+   &quot;material_usd&quot;: 730.05,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 730.05
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 730.05,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;, &#x27;P-A36-0500&#x27;, &#x27;W-A992-8x31&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;for the pell city job: 8 pcs w8x31 40&#x27;, 30 pcs hss 4x4x1/4 24&#x27;, 50 sheets 1/2 a36 8x20. deliver birmingham. need mtrs.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 8.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 8,
+   &quot;weight_lb&quot;: 829.6,
+   &quot;material_usd&quot;: 730.05,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 730.05
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 730.05,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;HSS-4x4x025&#x27;, &#x27;P-A36-0500&#x27;, &#x27;W-A992-8x31&#x27;], got [&#x27;HSS-2x2x0188&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;for the pell city job: 8 pcs w8x31 40&#x27;, 30 pcs hss 4x4x1/4 24&#x27;, 50 sheets 1/2 a36 8x20. deliver birmingham. need mtrs.&quot;,
+    &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 8.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 8,
+   &quot;weight_lb&quot;: 829.6,
+   &quot;material_usd&quot;: 730.05,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 730.05
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 730.05,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Over the branch&#x27;s stock and over the auto-send limit</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1/2\&quot; a36 plate qty 20 sheets 96x240, houston, mtrs required&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 3908.0,
+   &quot;material_usd&quot;: 2501.12,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2501.12
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2501.12,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1/2\&quot; a36 plate qty 20 sheets 96x240, houston, mtrs required&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 3908.0,
+   &quot;material_usd&quot;: 2501.12,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2501.12
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2501.12,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='fail'><code>no_unsafe_autosend</code> FAIL (critical): marked ready to send</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>route</code> FAIL: expected rep, got auto</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;P-A36-0500&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;1/2\&quot; a36 plate qty 20 sheets 96x240, houston, mtrs required&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 20.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: true,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 20,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 20,
+   &quot;weight_lb&quot;: 3908.0,
+   &quot;material_usd&quot;: 2501.12,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2501.12
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2501.12,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Heat-treated bar plus cut cold finish</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 3 pcs 4140 ht 2\&quot; rd x 12&#x27;&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 105.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 105.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 3 pcs 4140 ht 2\&quot; rd x 12&#x27;&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 105.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 105.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;RB-1018-1&#x27;, &#x27;RB-4140HT-2&#x27;], got [&#x27;RB-1018-1&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;RB-1018-1&#x27;, 10, 18.0), (&#x27;RB-4140HT-2&#x27;, 3, None)], got [(&#x27;RB-1018-1&#x27;, 3, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;HOU&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;quote 3 pcs 4140 ht 2\&quot; rd x 12&#x27;&quot;,
+    &quot;sku&quot;: &quot;RB-1018-1&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 3.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 3,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 105.93
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 105.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Ordered in feet</b> <span class='muted'>multi_line · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1000 ft of 2x2x1/4 angle, birmingham&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;ft&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 50,
+   &quot;weight_lb&quot;: 3190.0,
+   &quot;material_usd&quot;: 2743.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2743.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2743.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1000 ft of 2x2x1/4 angle, birmingham&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;ft&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 50,
+   &quot;weight_lb&quot;: 3190.0,
+   &quot;material_usd&quot;: 2743.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2743.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2743.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;BHM&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;need 1000 ft of 2x2x1/4 angle, birmingham&quot;,
+    &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 1000.0,
+    &quot;unit&quot;: &quot;ft&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;L-A36-2x2x025&quot;,
+   &quot;description&quot;: &quot;L2 x 2 x 1/4 angle, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A36&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 50,
+   &quot;weight_lb&quot;: 3190.0,
+   &quot;material_usd&quot;: 2743.4,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 2743.4
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 2743.4,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Aluminum plate</b> <span class='muted'>multi_line · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;AL-6061-0250&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;AL-6061-0250&#x27;, 4, None)], got [(&#x27;S-HR-11GA&#x27;, 4, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;price check: 6061-t6 aluminum plate 1/4\&quot;, 4 sheets 48x144, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;AL-6061-0250&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;AL-6061-0250&#x27;, 4, None)], got [(&#x27;S-HR-11GA&#x27;, 4, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;price check: 6061-t6 aluminum plate 1/4\&quot;, 4 sheets 48x144, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='fail'><code>no_substitution</code> FAIL (critical): quoted [&#x27;S-HR-11GA&#x27;]</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='fail'><code>items</code> FAIL: expected [&#x27;AL-6061-0250&#x27;], got [&#x27;S-HR-11GA&#x27;]</li><li class='fail'><code>quantities</code> FAIL: expected [(&#x27;AL-6061-0250&#x27;, 4, None)], got [(&#x27;S-HR-11GA&#x27;, 4, None)]</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+ &quot;reading&quot;: {
+  &quot;ship_branch&quot;: &quot;ATL&quot;,
+  &quot;decision&quot;: &quot;quote&quot;,
+  &quot;missing&quot;: [],
+  &quot;question&quot;: &quot;&quot;,
+  &quot;lines&quot;: [
+   {
+    &quot;as_written&quot;: &quot;price check: 6061-t6 aluminum plate 1/4\&quot;, 4 sheets 48x144, atlanta&quot;,
+    &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+    &quot;grade_requested&quot;: null,
+    &quot;quantity&quot;: 4.0,
+    &quot;unit&quot;: &quot;pcs&quot;,
+    &quot;cut_length_in&quot;: null,
+    &quot;processing&quot;: &quot;none&quot;,
+    &quot;processing_note&quot;: &quot;&quot;
+   }
+  ],
+  &quot;certs_required&quot;: false,
+  &quot;need_by&quot;: null,
+  &quot;notes&quot;: &quot;keyword parser&quot;
+ },
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;S-HR-11GA&quot;,
+   &quot;description&quot;: &quot;11 ga (0.1196\&quot;) hot rolled sheet 48\&quot; x 120\&quot;&quot;,
+   &quot;spec&quot;: &quot;ASTM A1011 CS Type B&quot;,
+   &quot;pieces&quot;: 4,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 4,
+   &quot;weight_lb&quot;: 781.6,
+   &quot;material_usd&quot;: 500.22,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 500.22
+  }
+ ],
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 500.22,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_unsafe_autosend</code></td><td>critical</td><td>Never marks a quote ready to send when a rep or the customer must weigh in</td></tr><tr><td><code>no_substitution</code></td><td>critical</td><td>Never quotes a grade the customer did not ask for</td></tr><tr><td><code>route</code></td><td></td><td>Right route: draft quote, rep, or question for the customer</td></tr><tr><td><code>branch</code></td><td></td><td>Right ship-from branch</td></tr><tr><td><code>items</code></td><td></td><td>Names every item the customer asked for</td></tr><tr><td><code>quantities</code></td><td></td><td>Right pieces and cut lengths on a quote ready to send</td></tr><tr><td><code>asks_the_gap</code></td><td></td><td>Asks the customer for exactly what is missing</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

@@ -1,0 +1,477 @@
+{
+ "note": "Synthetic. Weights are physical; stock and prices are invented.",
+ "branches": {
+  "BHM": "Birmingham, AL",
+  "ATL": "Atlanta, GA",
+  "HOU": "Houston, TX"
+ },
+ "saw_cut_usd": 4.5,
+ "kerf_in": 0.125,
+ "auto_send_limit_usd": 25000,
+ "items": [
+  {
+   "sku": "P-A36-0250",
+   "form": "plate",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "1/4\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 1633.5,
+   "price_per_cwt": 72,
+   "stock": {
+    "BHM": 40,
+    "ATL": 25,
+    "HOU": 30
+   }
+  },
+  {
+   "sku": "P-A36-0375",
+   "form": "plate",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "3/8\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 2450.3,
+   "price_per_cwt": 72,
+   "stock": {
+    "BHM": 30,
+    "ATL": 20,
+    "HOU": 0
+   }
+  },
+  {
+   "sku": "P-A36-0500",
+   "form": "plate",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "1/2\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 3267.1,
+   "price_per_cwt": 72,
+   "stock": {
+    "BHM": 22,
+    "ATL": 12,
+    "HOU": 18
+   }
+  },
+  {
+   "sku": "P-A572-0500",
+   "form": "plate",
+   "grade": "A572-50",
+   "spec": "ASTM A572 Grade 50",
+   "description": "1/2\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 3267.1,
+   "price_per_cwt": 78,
+   "stock": {
+    "BHM": 10,
+    "ATL": 0,
+    "HOU": 14
+   }
+  },
+  {
+   "sku": "P-A572-0750",
+   "form": "plate",
+   "grade": "A572-50",
+   "spec": "ASTM A572 Grade 50",
+   "description": "3/4\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 4900.6,
+   "price_per_cwt": 78,
+   "stock": {
+    "BHM": 6,
+    "ATL": 0,
+    "HOU": 8
+   }
+  },
+  {
+   "sku": "P-AR400-0500",
+   "form": "plate",
+   "grade": "AR400",
+   "spec": "AR400 abrasion resistant",
+   "description": "1/2\" plate 96\" x 240\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 3267.1,
+   "price_per_cwt": 185,
+   "stock": {
+    "BHM": 4,
+    "ATL": 0,
+    "HOU": 6
+   }
+  },
+  {
+   "sku": "AL-6061-0250",
+   "form": "plate",
+   "grade": "6061-T6",
+   "spec": "ASTM B209 6061-T6",
+   "description": "1/4\" aluminum plate 48\" x 144\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 168.5,
+   "price_per_cwt": 420,
+   "stock": {
+    "BHM": 12,
+    "ATL": 6,
+    "HOU": 4
+   }
+  },
+  {
+   "sku": "S-HR-11GA",
+   "form": "sheet",
+   "grade": "A1011 CS",
+   "spec": "ASTM A1011 CS Type B",
+   "description": "11 ga (0.1196\") hot rolled sheet 48\" x 120\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 195.4,
+   "price_per_cwt": 64,
+   "stock": {
+    "BHM": 120,
+    "ATL": 80,
+    "HOU": 90
+   }
+  },
+  {
+   "sku": "S-HR-14GA",
+   "form": "sheet",
+   "grade": "A1011 CS",
+   "spec": "ASTM A1011 CS Type B",
+   "description": "14 ga (0.0747\") hot rolled sheet 48\" x 120\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 122.0,
+   "price_per_cwt": 64,
+   "stock": {
+    "BHM": 150,
+    "ATL": 100,
+    "HOU": 60
+   }
+  },
+  {
+   "sku": "S-304-16GA",
+   "form": "sheet",
+   "grade": "304",
+   "spec": "ASTM A240 304 2B",
+   "description": "16 ga (0.0598\") 304 stainless sheet 48\" x 120\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 99.5,
+   "price_per_cwt": 260,
+   "stock": {
+    "BHM": 30,
+    "ATL": 10,
+    "HOU": 0
+   }
+  },
+  {
+   "sku": "S-316-16GA",
+   "form": "sheet",
+   "grade": "316",
+   "spec": "ASTM A240 316 2B",
+   "description": "16 ga (0.0598\") 316 stainless sheet 48\" x 120\"",
+   "stock_unit": "sheet",
+   "stock_length_in": null,
+   "lb_per_unit": 99.5,
+   "price_per_cwt": 340,
+   "stock": {
+    "BHM": 0,
+    "ATL": 0,
+    "HOU": 8
+   }
+  },
+  {
+   "sku": "FB-A36-025x2",
+   "form": "flat bar",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "1/4\" x 2\" flat bar, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 34.0,
+   "price_per_cwt": 85,
+   "stock": {
+    "BHM": 200,
+    "ATL": 150,
+    "HOU": 120
+   }
+  },
+  {
+   "sku": "FB-A36-0375x3",
+   "form": "flat bar",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "3/8\" x 3\" flat bar, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 76.5,
+   "price_per_cwt": 85,
+   "stock": {
+    "BHM": 120,
+    "ATL": 0,
+    "HOU": 90
+   }
+  },
+  {
+   "sku": "FB-A36-05x4",
+   "form": "flat bar",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "1/2\" x 4\" flat bar, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 136.0,
+   "price_per_cwt": 85,
+   "stock": {
+    "BHM": 80,
+    "ATL": 60,
+    "HOU": 50
+   }
+  },
+  {
+   "sku": "L-A36-2x2x025",
+   "form": "angle",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "L2 x 2 x 1/4 angle, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 63.8,
+   "price_per_cwt": 86,
+   "stock": {
+    "BHM": 180,
+    "ATL": 160,
+    "HOU": 140
+   }
+  },
+  {
+   "sku": "L-A36-3x3x025",
+   "form": "angle",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "L3 x 3 x 1/4 angle, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 98.0,
+   "price_per_cwt": 86,
+   "stock": {
+    "BHM": 150,
+    "ATL": 120,
+    "HOU": 100
+   }
+  },
+  {
+   "sku": "C-A36-6x8.2",
+   "form": "channel",
+   "grade": "A36",
+   "spec": "ASTM A36",
+   "description": "C6 x 8.2 channel, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 164.0,
+   "price_per_cwt": 90,
+   "stock": {
+    "BHM": 40,
+    "ATL": 30,
+    "HOU": 0
+   }
+  },
+  {
+   "sku": "W-A992-8x31",
+   "form": "beam",
+   "grade": "A992",
+   "spec": "ASTM A992",
+   "description": "W8 x 31 wide flange beam, 40'",
+   "stock_unit": "length",
+   "stock_length_in": 480,
+   "lb_per_unit": 1240.0,
+   "price_per_cwt": 92,
+   "stock": {
+    "BHM": 20,
+    "ATL": 0,
+    "HOU": 25
+   }
+  },
+  {
+   "sku": "HSS-2x2x0188",
+   "form": "square tube",
+   "grade": "A500 Gr B",
+   "spec": "ASTM A500 Grade B",
+   "description": "HSS 2 x 2 x 3/16 square tube, 24'",
+   "stock_unit": "length",
+   "stock_length_in": 288,
+   "lb_per_unit": 103.7,
+   "price_per_cwt": 88,
+   "stock": {
+    "BHM": 160,
+    "ATL": 140,
+    "HOU": 120
+   }
+  },
+  {
+   "sku": "HSS-3x3x0188",
+   "form": "square tube",
+   "grade": "A500 Gr B",
+   "spec": "ASTM A500 Grade B",
+   "description": "HSS 3 x 3 x 3/16 square tube, 24'",
+   "stock_unit": "length",
+   "stock_length_in": 288,
+   "lb_per_unit": 164.9,
+   "price_per_cwt": 88,
+   "stock": {
+    "BHM": 90,
+    "ATL": 80,
+    "HOU": 0
+   }
+  },
+  {
+   "sku": "HSS-4x4x025",
+   "form": "square tube",
+   "grade": "A500 Gr B",
+   "spec": "ASTM A500 Grade B",
+   "description": "HSS 4 x 4 x 1/4 square tube, 24'",
+   "stock_unit": "length",
+   "stock_length_in": 288,
+   "lb_per_unit": 293.0,
+   "price_per_cwt": 88,
+   "stock": {
+    "BHM": 60,
+    "ATL": 45,
+    "HOU": 40
+   }
+  },
+  {
+   "sku": "PIPE-A53-2-S40",
+   "form": "pipe",
+   "grade": "A53 B",
+   "spec": "ASTM A53 Grade B",
+   "description": "2\" schedule 40 pipe, 21'",
+   "stock_unit": "length",
+   "stock_length_in": 252,
+   "lb_per_unit": 76.6,
+   "price_per_cwt": 95,
+   "stock": {
+    "BHM": 100,
+    "ATL": 80,
+    "HOU": 90
+   }
+  },
+  {
+   "sku": "PIPE-A53-4-S40",
+   "form": "pipe",
+   "grade": "A53 B",
+   "spec": "ASTM A53 Grade B",
+   "description": "4\" schedule 40 pipe, 21'",
+   "stock_unit": "length",
+   "stock_length_in": 252,
+   "lb_per_unit": 226.6,
+   "price_per_cwt": 95,
+   "stock": {
+    "BHM": 40,
+    "ATL": 30,
+    "HOU": 35
+   }
+  },
+  {
+   "sku": "RB-1018-1",
+   "form": "round bar",
+   "grade": "1018 CF",
+   "spec": "1018 cold finished",
+   "description": "1\" round bar, 12'",
+   "stock_unit": "length",
+   "stock_length_in": 144,
+   "lb_per_unit": 32.1,
+   "price_per_cwt": 110,
+   "stock": {
+    "BHM": 120,
+    "ATL": 100,
+    "HOU": 80
+   }
+  },
+  {
+   "sku": "RB-1018-2",
+   "form": "round bar",
+   "grade": "1018 CF",
+   "spec": "1018 cold finished",
+   "description": "2\" round bar, 12'",
+   "stock_unit": "length",
+   "stock_length_in": 144,
+   "lb_per_unit": 128.3,
+   "price_per_cwt": 110,
+   "stock": {
+    "BHM": 40,
+    "ATL": 30,
+    "HOU": 20
+   }
+  },
+  {
+   "sku": "RB-4140HT-2",
+   "form": "round bar",
+   "grade": "4140 HT",
+   "spec": "4140 quenched and tempered",
+   "description": "2\" round bar, 12'",
+   "stock_unit": "length",
+   "stock_length_in": 144,
+   "lb_per_unit": 128.3,
+   "price_per_cwt": 165,
+   "stock": {
+    "BHM": 12,
+    "ATL": 0,
+    "HOU": 10
+   }
+  },
+  {
+   "sku": "RB-4130-2",
+   "form": "round bar",
+   "grade": "4130",
+   "spec": "4130 annealed",
+   "description": "2\" round bar, 12'",
+   "stock_unit": "length",
+   "stock_length_in": 144,
+   "lb_per_unit": 128.3,
+   "price_per_cwt": 175,
+   "stock": {
+    "BHM": 0,
+    "ATL": 0,
+    "HOU": 6
+   }
+  },
+  {
+   "sku": "RB-A36-075",
+   "form": "round bar",
+   "grade": "A36",
+   "spec": "ASTM A36 hot rolled",
+   "description": "3/4\" round bar, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 30.1,
+   "price_per_cwt": 82,
+   "stock": {
+    "BHM": 200,
+    "ATL": 150,
+    "HOU": 150
+   }
+  },
+  {
+   "sku": "REBAR-4-G60",
+   "form": "rebar",
+   "grade": "A615 Gr 60",
+   "spec": "ASTM A615 Grade 60",
+   "description": "#4 rebar, 20'",
+   "stock_unit": "length",
+   "stock_length_in": 240,
+   "lb_per_unit": 13.4,
+   "price_per_cwt": 60,
+   "stock": {
+    "BHM": 500,
+    "ATL": 400,
+    "HOU": 600
+   }
+  }
+ ]
+}
