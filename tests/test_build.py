@@ -93,3 +93,12 @@ def test_never_sends():
 def test_cases_are_valid_json():
     for line in (ROOT / "data" / "eval_cases.jsonl").read_text().splitlines():
         json.loads(line)
+
+
+def test_grade_match_allows_shorthand_but_not_another_grade():
+    from quoting.route import grade_ok
+    for req, cat in [("A500", "A500 Gr B"), ("gr 60", "A615 Gr 60"), ("1018 cold finish", "1018 CF"), ("A53", "A53 B"),
+                     ("A572 Gr 50", "A572-50"), ("4140 HT", "4140 HT"), ("6061-T6", "6061-T6"), (None, "A36")]:
+        assert grade_ok(req, cat), (req, cat)
+    for req, cat in [("4130", "4140 HT"), ("AR500", "AR400"), ("316", "304"), ("A572 Gr 50", "A36"), ("A36", "A572-50")]:
+        assert not grade_ok(req, cat), (req, cat)

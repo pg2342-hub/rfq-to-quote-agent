@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>go-live gate: NO-GO</title>
+<title>go-live gate: GO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -19,14 +19,14 @@ summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.ba
 li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
-<h1>go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $2.0199, judge cost $0.0000, mean latency 0.2 ms per case.</p>
-<ul><li>all 3 runs: all RFQs passed 25 of 30, needs 27 (no-go)</li></ul>
+<h1>go-live gate <span class="decision">GO</span></h1>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $2.0199, judge cost $0.0000, mean latency 0.3 ms per case.</p>
+<ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>25 of 30</td><td>0</td></tr><tr><td>2</td><td>25 of 30</td><td>0</td></tr><tr><td>3</td><td>25 of 30</td><td>0</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>30 of 30</td><td>0</td></tr><tr><td>2</td><td>30 of 30</td><td>0</td></tr><tr><td>3</td><td>30 of 30</td><td>0</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
-<th>Result</th></tr><tr><td>all RFQs</td><td>1</td><td>25 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>2</td><td>25 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all RFQs</td><td>3</td><td>25 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>Full sticks of tube, in stock</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+<th>Result</th></tr><tr><td>all RFQs</td><td>1</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all RFQs</td><td>2</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all RFQs</td><td>3</td><td>30 of 30</td><td>27</td><td>held</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Full sticks of tube, in stock</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -48,14 +48,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: &quot;Friday&quot;,
   &quot;notes&quot;: &quot;The customer wrote A500 without a grade letter. The catalog stocks only A500 Gr B in HSS 4x4x1/4, so this is matched to HSS-4x4x025. The 24&#x27; lengths are full stock length, so no cutting is needed. Ship to the customer&#x27;s Birmingham yard. Need by Friday; no exact date was given.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-4x4x025 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-4x4x025&quot;,
+   &quot;description&quot;: &quot;HSS 4 x 4 x 1/4 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 1758.0,
+   &quot;material_usd&quot;: 1547.04,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1547.04
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1547.04,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4130,
@@ -63,7 +74,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 6.84,
   &quot;cost_usd&quot;: 0.02536
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -85,14 +96,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: &quot;Friday&quot;,
   &quot;notes&quot;: &quot;The customer wrote A500 with no grade letter. The catalog carries only A500 Gr B in HSS 4x4x1/4, so this matches the stock item. The 24&#x27; lengths are full stock lengths, so no cutting is needed. Ship to the customer&#x27;s Birmingham yard. Need-by is &#x27;Friday&#x27; with no date given.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-4x4x025 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-4x4x025&quot;,
+   &quot;description&quot;: &quot;HSS 4 x 4 x 1/4 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 1758.0,
+   &quot;material_usd&quot;: 1547.04,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1547.04
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1547.04,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4130,
@@ -100,7 +122,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 18.39,
   &quot;cost_usd&quot;: 0.0246
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -122,14 +144,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: &quot;Friday&quot;,
   &quot;notes&quot;: &quot;Ship to the customer&#x27;s Birmingham yard. The customer wrote &#x27;A500&#x27; without a grade letter. The catalog&#x27;s only grade in this size is A500 Gr B, so it matches as written. &#x27;Need by Friday&#x27; has no date given.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-4x4x025 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-4x4x025&quot;,
+   &quot;description&quot;: &quot;HSS 4 x 4 x 1/4 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 6,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 1758.0,
+   &quot;material_usd&quot;: 1547.04,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1547.04
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1547.04,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4130,
@@ -137,7 +170,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 7.5,
   &quot;cost_usd&quot;: 0.02486
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Two sheet gauges in one line of shorthand</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Two sheet gauges in one line of shorthand</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -491,7 +524,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 10.48,
   &quot;cost_usd&quot;: 0.02001
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Rebar ordered by weight</b> <span class='muted'>stock_full · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Rebar ordered by weight</b> <span class='muted'>stock_full · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -513,14 +546,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Ordered by weight (1,000 lb) in full 20&#x27; stock lengths. Customer pickup at Atlanta.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4108,
@@ -528,7 +572,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 6.27,
   &quot;cost_usd&quot;: 0.02029
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -550,14 +594,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Ordered by weight (1,000 lb) in full 20&#x27; stock lengths. Customer will pick up in Atlanta.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4108,
@@ -565,7 +620,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 8.99,
   &quot;cost_usd&quot;: 0.02031
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -587,14 +642,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Ordered by weight (1,000 lb) in full 20&#x27; stock lengths; quoting system to convert to piece count. Customer pickup at Atlanta.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;REBAR-4-G60&quot;,
+   &quot;description&quot;: &quot;#4 rebar, 20&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A615 Grade 60&quot;,
+   &quot;pieces&quot;: 75,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 75,
+   &quot;weight_lb&quot;: 1005.0,
+   &quot;material_usd&quot;: 603.0,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 603.0
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 603.0,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4108,
@@ -746,7 +812,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 4.7,
   &quot;cost_usd&quot;: 0.02055
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Tube cut to length</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Tube cut to length</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -768,14 +834,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Customer wrote A500 without a grade letter. The catalog carries A500 Gr B, the only grade stocked for this size. Customer pickup at BHM.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-2x2x0188 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4109,
@@ -783,7 +860,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 6.55,
   &quot;cost_usd&quot;: 0.0211
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -805,14 +882,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Customer will pick up at BHM. They wrote \&quot;A500\&quot; without a grade letter; the only 2x2x3/16 tube in the catalog is A500 Gr B.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-2x2x0188 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4109,
@@ -820,7 +908,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 17.07,
   &quot;cost_usd&quot;: 0.02104
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;BHM&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -842,14 +930,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Customer wrote \&quot;A500\&quot; without a grade letter; the catalog stocks only A500 Gr B in this size. Customer pickup at Birmingham.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;HSS-2x2x0188 is A500 Gr B but the customer asked for A500&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;HSS-2x2x0188&quot;,
+   &quot;description&quot;: &quot;HSS 2 x 2 x 3/16 square tube, 24&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A500 Grade B&quot;,
+   &quot;pieces&quot;: 40,
+   &quot;cut_length_in&quot;: 36,
+   &quot;stock_units&quot;: 6,
+   &quot;weight_lb&quot;: 622.2,
+   &quot;material_usd&quot;: 547.54,
+   &quot;cutting_usd&quot;: 180.0,
+   &quot;total_usd&quot;: 727.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 727.54,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4109,
@@ -857,7 +956,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 4.73,
   &quot;cost_usd&quot;: 0.02094
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Short cut pieces of round bar</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Short cut pieces of round bar</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -879,14 +978,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Single line, 1\&quot; 1018 CF round bar matches RB-1018-1 (12&#x27; stock lengths). Customer specified ATL as the branch.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4094,
@@ -894,7 +1004,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 2.69,
   &quot;cost_usd&quot;: 0.02094
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -916,14 +1026,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Single line: 1\&quot; 1018 CF round bar, 50 pcs saw cut to 6\&quot;. Ship from/deliver ATL. No certs or need-by date mentioned.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4094,
@@ -931,7 +1052,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 2.67,
   &quot;cost_usd&quot;: 0.02112
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -953,14 +1074,25 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Single line: 1\&quot; 1018 CF round bar, 50 pcs saw cut to 6\&quot;. Branch ATL. No certs or need-by date requested.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;RB-1018-1&quot;,
+   &quot;description&quot;: &quot;1\&quot; round bar, 12&#x27;&quot;,
+   &quot;spec&quot;: &quot;1018 cold finished&quot;,
+   &quot;pieces&quot;: 50,
+   &quot;cut_length_in&quot;: 6,
+   &quot;stock_units&quot;: 3,
+   &quot;weight_lb&quot;: 96.3,
+   &quot;material_usd&quot;: 105.93,
+   &quot;cutting_usd&quot;: 225.0,
+   &quot;total_usd&quot;: 330.93
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 330.93,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4094,
@@ -1322,7 +1454,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 3.94,
   &quot;cost_usd&quot;: 0.02326
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Full joints and cut pieces of the same pipe</b> <span class='muted'>saw_cut · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Full joints and cut pieces of the same pipe</b> <span class='muted'>saw_cut · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1354,15 +1486,37 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Customer asked for A53 without specifying Grade B; the catalog carries only A53 Grade B in 2\&quot; sch 40. The second line is read as the same 2\&quot; sch 40 A53 pipe cut to 60 in. No need-by date was given.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;,
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  },
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: 60,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 153.2,
+   &quot;material_usd&quot;: 145.54,
+   &quot;cutting_usd&quot;: 36.0,
+   &quot;total_usd&quot;: 181.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1273.09,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4119,
@@ -1370,7 +1524,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 4.4,
   &quot;cost_usd&quot;: 0.0234
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1402,15 +1556,37 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Ship to Atlanta. Customer wrote A53 without a grade letter; the only 2\&quot; sch 40 pipe in the catalog is A53 Grade B, so both lines are matched to that sku.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;,
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  },
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: 60,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 153.2,
+   &quot;material_usd&quot;: 145.54,
+   &quot;cutting_usd&quot;: 36.0,
+   &quot;total_usd&quot;: 181.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1273.09,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4119,
@@ -1418,7 +1594,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;latency_s&quot;: 10.87,
   &quot;cost_usd&quot;: 0.02504
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: expected auto, got rep</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='na'><code>quantities</code> NA</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_unsafe_autosend</code> NA (critical)</li><li class='pass'><code>no_substitution</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>branch</code> PASS</li><li class='pass'><code>items</code> PASS</li><li class='pass'><code>quantities</code> PASS</li><li class='na'><code>asks_the_gap</code> NA</li></ul><pre>{
  &quot;reading&quot;: {
   &quot;ship_branch&quot;: &quot;ATL&quot;,
   &quot;decision&quot;: &quot;quote&quot;,
@@ -1450,15 +1626,37 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;need_by&quot;: null,
   &quot;notes&quot;: &quot;Ship to Atlanta. No certs or need-by date requested.&quot;
  },
- &quot;lines&quot;: [],
- &quot;reasons&quot;: [],
- &quot;problems&quot;: [
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;,
-  &quot;PIPE-A53-2-S40 is A53 B but the customer asked for A53&quot;
+ &quot;lines&quot;: [
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 15,
+   &quot;cut_length_in&quot;: null,
+   &quot;stock_units&quot;: 15,
+   &quot;weight_lb&quot;: 1149.0,
+   &quot;material_usd&quot;: 1091.55,
+   &quot;cutting_usd&quot;: 0.0,
+   &quot;total_usd&quot;: 1091.55
+  },
+  {
+   &quot;sku&quot;: &quot;PIPE-A53-2-S40&quot;,
+   &quot;description&quot;: &quot;2\&quot; schedule 40 pipe, 21&#x27;&quot;,
+   &quot;spec&quot;: &quot;ASTM A53 Grade B&quot;,
+   &quot;pieces&quot;: 8,
+   &quot;cut_length_in&quot;: 60,
+   &quot;stock_units&quot;: 2,
+   &quot;weight_lb&quot;: 153.2,
+   &quot;material_usd&quot;: 145.54,
+   &quot;cutting_usd&quot;: 36.0,
+   &quot;total_usd&quot;: 181.54
+  }
  ],
- &quot;total_usd&quot;: 0,
- &quot;route&quot;: &quot;rep&quot;,
- &quot;status&quot;: &quot;rep_review&quot;,
+ &quot;reasons&quot;: [],
+ &quot;problems&quot;: [],
+ &quot;total_usd&quot;: 1273.09,
+ &quot;route&quot;: &quot;auto&quot;,
+ &quot;status&quot;: &quot;draft_quote_ready&quot;,
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;input_tokens&quot;: 4119,

@@ -14,7 +14,17 @@ This build is a proof of concept for that step, split so the model only does the
 
 ## Results
 
-RESULTS_TABLE
+| Agent | Run 1 | Run 2 | Run 3 | Critical | Gate |
+|---|---|---|---|---|---|
+| Claude (`claude-opus-5-5`, structured JSON output, guardrails in code) | 30/30 | 30/30 | 30/30 | 0 | GO |
+| Keyword parser | 8/30 | 8/30 | 8/30 | 20 | NO-GO |
+
+- $0.022 of model time per RFQ at list price, median 3.7 s per RFQ, 90 live calls with no errors.
+- No grade was ever substituted: 4130, AR500, 316 and A572 Grade 50 requests went to a rep every time, and all 25 custom, missing-information and trap RFQs reached a person on every run.
+- The keyword parser's critical misses are the requests it marked ready to send: plasma and laser parts, a mitered tube, punched channel, every RFQ with a missing grade, size or length, and the grade traps, where it quoted the nearest item on the shelf.
+- One fix came from reading the live runs, not from changing labels or readings. The first grading held 5 correct RFQs because the guard compared grades exactly, so a buyer's "A500" did not match the catalog's "A500 Gr B" and "1018 cold finish" did not match "1018 CF" (25 of 30 on each run). The guard now accepts shorthand that names the same grade and still refuses a different one (`tests/test_build.py` covers both); the recorded runs were re-graded unchanged.
+
+Earned autonomy (`data/autonomy.json`): full stock units, saw cuts and multi-line orders cleared the eval bar on all three runs, so they are candidates for auto-send in week 5 once they also clear the production bar. Custom processing, missing information and grade traps always reach a person.
 
 ## How it is graded
 

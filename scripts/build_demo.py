@@ -233,7 +233,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
   <div class="work"><div id="w-rfq">{first[2]}</div><div id="w-q">{first[3]}</div></div>
 
   <h2 id="why">Why it is built this way</h2>
-  <p class="point">Quoting is where a distributor wins or loses the order, and the hard part is not arithmetic. It is reading <b>"1/2 x 4 A36, qty 12 @ 10'-0"</b>" correctly, knowing that 4140 is not 4130, and noticing when a request needs a burn table or a question back. So the model only reads. Prices, stock and limits are code the distributor already trusts.</p>
+  <p class="point">Quoting is where a distributor wins or loses the order, and the hard part is not arithmetic. It is reading <b class="mono">1/2 x 4 A36, qty 12 @ 10'-0"</b> correctly, knowing that 4140 is not 4130, and noticing when a request needs a burn table or a question back. So the model only reads. Prices, stock and limits are code the distributor already trusts.</p>
   <ol class="flow">
     <li><b>Inbound RFQ</b>Email, web form, or a rep's call note, as written.</li>
     <li><b>Reading</b>Claude names catalog items, quantities, units, cut lengths, custom work and gaps.</li>

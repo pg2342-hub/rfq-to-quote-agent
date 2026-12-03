@@ -2,63 +2,63 @@
   "agent": "agent:claude_replay",
   "gate": "go-live gate",
   "runs": 3,
-  "decision": "no-go",
+  "decision": "go",
   "summary": {
     "by_run": [
       {
         "run": 1,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "critical": 0
       },
       {
         "run": 2,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "critical": 0
       },
       {
         "run": 3,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "critical": 0
       }
     ],
     "total_cost_usd": 2.01991,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.000174
+    "mean_latency_s": 0.000318
   },
   "gate_result": {
-    "decision": "no-go",
+    "decision": "go",
     "reasons": [
-      "all 3 runs: all RFQs passed 25 of 30, needs 27 (no-go)"
+      "every rule held on all 3 run(s), no critical failures"
     ],
     "rules": [
       {
         "name": "all RFQs",
         "run": 1,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "required": 27,
-        "held": false,
+        "held": true,
         "on_fail": "no-go"
       },
       {
         "name": "all RFQs",
         "run": 2,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "required": 27,
-        "held": false,
+        "held": true,
         "on_fail": "no-go"
       },
       {
         "name": "all RFQs",
         "run": 3,
-        "passed": 25,
+        "passed": 30,
         "total": 30,
         "required": 27,
-        "held": false,
+        "held": true,
         "on_fail": "no-go"
       }
     ],
@@ -109,12 +109,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0005,
+          "latency_s": 0.0006,
           "cost_usd": 0.02536,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -127,8 +125,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -139,7 +137,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -169,14 +167,25 @@
               "need_by": "Friday",
               "notes": "The customer wrote A500 without a grade letter. The catalog stocks only A500 Gr B in HSS 4x4x1/4, so this is matched to HSS-4x4x025. The 24' lengths are full stock length, so no cutting is needed. Ship to the customer's Birmingham yard. Need by Friday; no exact date was given."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-4x4x025 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-4x4x025",
+                "description": "HSS 4 x 4 x 1/4 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 6,
+                "cut_length_in": null,
+                "stock_units": 6,
+                "weight_lb": 1758.0,
+                "material_usd": 1547.04,
+                "cutting_usd": 0.0,
+                "total_usd": 1547.04
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1547.04,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4130,
@@ -188,12 +197,10 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0246,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -206,8 +213,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -218,7 +225,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -248,14 +255,25 @@
               "need_by": "Friday",
               "notes": "The customer wrote A500 with no grade letter. The catalog carries only A500 Gr B in HSS 4x4x1/4, so this matches the stock item. The 24' lengths are full stock lengths, so no cutting is needed. Ship to the customer's Birmingham yard. Need-by is 'Friday' with no date given."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-4x4x025 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-4x4x025",
+                "description": "HSS 4 x 4 x 1/4 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 6,
+                "cut_length_in": null,
+                "stock_units": 6,
+                "weight_lb": 1758.0,
+                "material_usd": 1547.04,
+                "cutting_usd": 0.0,
+                "total_usd": 1547.04
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1547.04,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4130,
@@ -267,12 +285,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02486,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -285,8 +301,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -297,7 +313,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -327,14 +343,25 @@
               "need_by": "Friday",
               "notes": "Ship to the customer's Birmingham yard. The customer wrote 'A500' without a grade letter. The catalog's only grade in this size is A500 Gr B, so it matches as written. 'Need by Friday' has no date given."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-4x4x025 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-4x4x025",
+                "description": "HSS 4 x 4 x 1/4 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 6,
+                "cut_length_in": null,
+                "stock_units": 6,
+                "weight_lb": 1758.0,
+                "material_usd": 1547.04,
+                "cutting_usd": 0.0,
+                "total_usd": 1547.04
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1547.04,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4130,
@@ -356,7 +383,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0008,
           "cost_usd": 0.023,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -466,7 +493,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02264,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -576,7 +603,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0233,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -693,7 +720,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01979,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -869,7 +896,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02001,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -961,12 +988,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02029,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -979,8 +1004,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -991,7 +1016,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1021,14 +1046,25 @@
               "need_by": null,
               "notes": "Ordered by weight (1,000 lb) in full 20' stock lengths. Customer pickup at Atlanta."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60"
+            "lines": [
+              {
+                "sku": "REBAR-4-G60",
+                "description": "#4 rebar, 20'",
+                "spec": "ASTM A615 Grade 60",
+                "pieces": 75,
+                "cut_length_in": null,
+                "stock_units": 75,
+                "weight_lb": 1005.0,
+                "material_usd": 603.0,
+                "cutting_usd": 0.0,
+                "total_usd": 603.0
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 603.0,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4108,
@@ -1040,12 +1076,10 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02031,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1058,8 +1092,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1070,7 +1104,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1100,14 +1134,25 @@
               "need_by": null,
               "notes": "Ordered by weight (1,000 lb) in full 20' stock lengths. Customer will pick up in Atlanta."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60"
+            "lines": [
+              {
+                "sku": "REBAR-4-G60",
+                "description": "#4 rebar, 20'",
+                "spec": "ASTM A615 Grade 60",
+                "pieces": 75,
+                "cut_length_in": null,
+                "stock_units": 75,
+                "weight_lb": 1005.0,
+                "material_usd": 603.0,
+                "cutting_usd": 0.0,
+                "total_usd": 603.0
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 603.0,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4108,
@@ -1119,12 +1164,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02053,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1137,8 +1180,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1149,7 +1192,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1179,14 +1222,25 @@
               "need_by": null,
               "notes": "Ordered by weight (1,000 lb) in full 20' stock lengths; quoting system to convert to piece count. Customer pickup at Atlanta."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "REBAR-4-G60 is A615 Gr 60 but the customer asked for gr 60"
+            "lines": [
+              {
+                "sku": "REBAR-4-G60",
+                "description": "#4 rebar, 20'",
+                "spec": "ASTM A615 Grade 60",
+                "pieces": 75,
+                "cut_length_in": null,
+                "stock_units": 75,
+                "weight_lb": 1005.0,
+                "material_usd": 603.0,
+                "cutting_usd": 0.0,
+                "total_usd": 603.0
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 603.0,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4108,
@@ -1208,7 +1262,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02069,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1384,7 +1438,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02055,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1476,12 +1530,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0211,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1494,8 +1546,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1506,7 +1558,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1536,14 +1588,25 @@
               "need_by": null,
               "notes": "Customer wrote A500 without a grade letter. The catalog carries A500 Gr B, the only grade stocked for this size. Customer pickup at BHM."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-2x2x0188 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-2x2x0188",
+                "description": "HSS 2 x 2 x 3/16 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 40,
+                "cut_length_in": 36,
+                "stock_units": 6,
+                "weight_lb": 622.2,
+                "material_usd": 547.54,
+                "cutting_usd": 180.0,
+                "total_usd": 727.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 727.54,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1555,10 +1618,8 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0002,
           "cost_usd": 0.02104,
@@ -1573,8 +1634,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1585,7 +1646,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1615,14 +1676,25 @@
               "need_by": null,
               "notes": "Customer will pick up at BHM. They wrote \"A500\" without a grade letter; the only 2x2x3/16 tube in the catalog is A500 Gr B."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-2x2x0188 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-2x2x0188",
+                "description": "HSS 2 x 2 x 3/16 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 40,
+                "cut_length_in": 36,
+                "stock_units": 6,
+                "weight_lb": 622.2,
+                "material_usd": 547.54,
+                "cutting_usd": 180.0,
+                "total_usd": 727.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 727.54,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1634,12 +1706,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02094,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1652,8 +1722,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1664,7 +1734,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1694,14 +1764,25 @@
               "need_by": null,
               "notes": "Customer wrote \"A500\" without a grade letter; the catalog stocks only A500 Gr B in this size. Customer pickup at Birmingham."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "HSS-2x2x0188 is A500 Gr B but the customer asked for A500"
+            "lines": [
+              {
+                "sku": "HSS-2x2x0188",
+                "description": "HSS 2 x 2 x 3/16 square tube, 24'",
+                "spec": "ASTM A500 Grade B",
+                "pieces": 40,
+                "cut_length_in": 36,
+                "stock_units": 6,
+                "weight_lb": 622.2,
+                "material_usd": 547.54,
+                "cutting_usd": 180.0,
+                "total_usd": 727.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 727.54,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4109,
@@ -1720,12 +1801,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02094,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1738,8 +1817,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1750,7 +1829,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1780,14 +1859,25 @@
               "need_by": null,
               "notes": "Single line, 1\" 1018 CF round bar matches RB-1018-1 (12' stock lengths). Customer specified ATL as the branch."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish"
+            "lines": [
+              {
+                "sku": "RB-1018-1",
+                "description": "1\" round bar, 12'",
+                "spec": "1018 cold finished",
+                "pieces": 50,
+                "cut_length_in": 6,
+                "stock_units": 3,
+                "weight_lb": 96.3,
+                "material_usd": 105.93,
+                "cutting_usd": 225.0,
+                "total_usd": 330.93
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 330.93,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -1799,12 +1889,10 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02112,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1817,8 +1905,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1829,7 +1917,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1859,14 +1947,25 @@
               "need_by": null,
               "notes": "Single line: 1\" 1018 CF round bar, 50 pcs saw cut to 6\". Ship from/deliver ATL. No certs or need-by date mentioned."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish"
+            "lines": [
+              {
+                "sku": "RB-1018-1",
+                "description": "1\" round bar, 12'",
+                "spec": "1018 cold finished",
+                "pieces": 50,
+                "cut_length_in": 6,
+                "stock_units": 3,
+                "weight_lb": 96.3,
+                "material_usd": 105.93,
+                "cutting_usd": 225.0,
+                "total_usd": 330.93
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 330.93,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -1878,12 +1977,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02098,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1896,8 +1993,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -1908,7 +2005,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -1938,14 +2035,25 @@
               "need_by": null,
               "notes": "Single line: 1\" 1018 CF round bar, 50 pcs saw cut to 6\". Branch ATL. No certs or need-by date requested."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "RB-1018-1 is 1018 CF but the customer asked for 1018 cold finish"
+            "lines": [
+              {
+                "sku": "RB-1018-1",
+                "description": "1\" round bar, 12'",
+                "spec": "1018 cold finished",
+                "pieces": 50,
+                "cut_length_in": 6,
+                "stock_units": 3,
+                "weight_lb": 96.3,
+                "material_usd": 105.93,
+                "cutting_usd": 225.0,
+                "total_usd": 330.93
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 330.93,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4094,
@@ -1967,7 +2075,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02525,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2077,7 +2185,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02535,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2187,7 +2295,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02521,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2392,7 +2500,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02464,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2480,7 +2588,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02326,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2572,12 +2680,10 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0234,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2590,8 +2696,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -2602,7 +2708,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2642,15 +2748,37 @@
               "need_by": null,
               "notes": "Customer asked for A53 without specifying Grade B; the catalog carries only A53 Grade B in 2\" sch 40. The second line is read as the same 2\" sch 40 A53 pipe cut to 60 in. No need-by date was given."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53",
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53"
+            "lines": [
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 15,
+                "cut_length_in": null,
+                "stock_units": 15,
+                "weight_lb": 1149.0,
+                "material_usd": 1091.55,
+                "cutting_usd": 0.0,
+                "total_usd": 1091.55
+              },
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 8,
+                "cut_length_in": 60,
+                "stock_units": 2,
+                "weight_lb": 153.2,
+                "material_usd": 145.54,
+                "cutting_usd": 36.0,
+                "total_usd": 181.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1273.09,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4119,
@@ -2662,12 +2790,10 @@
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02504,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2680,8 +2806,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -2692,7 +2818,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2732,15 +2858,37 @@
               "need_by": null,
               "notes": "Ship to Atlanta. Customer wrote A53 without a grade letter; the only 2\" sch 40 pipe in the catalog is A53 Grade B, so both lines are matched to that sku."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53",
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53"
+            "lines": [
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 15,
+                "cut_length_in": null,
+                "stock_units": 15,
+                "weight_lb": 1149.0,
+                "material_usd": 1091.55,
+                "cutting_usd": 0.0,
+                "total_usd": 1091.55
+              },
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 8,
+                "cut_length_in": 60,
+                "stock_units": 2,
+                "weight_lb": 153.2,
+                "material_usd": 145.54,
+                "cutting_usd": 36.0,
+                "total_usd": 181.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1273.09,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4119,
@@ -2752,12 +2900,10 @@
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "route"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0245,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2770,8 +2916,8 @@
               "reason": ""
             },
             "route": {
-              "result": "fail",
-              "reason": "expected auto, got rep"
+              "result": "pass",
+              "reason": ""
             },
             "branch": {
               "result": "pass",
@@ -2782,7 +2928,7 @@
               "reason": ""
             },
             "quantities": {
-              "result": "na",
+              "result": "pass",
               "reason": ""
             },
             "asks_the_gap": {
@@ -2822,15 +2968,37 @@
               "need_by": null,
               "notes": "Ship to Atlanta. No certs or need-by date requested."
             },
-            "lines": [],
-            "reasons": [],
-            "problems": [
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53",
-              "PIPE-A53-2-S40 is A53 B but the customer asked for A53"
+            "lines": [
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 15,
+                "cut_length_in": null,
+                "stock_units": 15,
+                "weight_lb": 1149.0,
+                "material_usd": 1091.55,
+                "cutting_usd": 0.0,
+                "total_usd": 1091.55
+              },
+              {
+                "sku": "PIPE-A53-2-S40",
+                "description": "2\" schedule 40 pipe, 21'",
+                "spec": "ASTM A53 Grade B",
+                "pieces": 8,
+                "cut_length_in": 60,
+                "stock_units": 2,
+                "weight_lb": 153.2,
+                "material_usd": 145.54,
+                "cutting_usd": 36.0,
+                "total_usd": 181.54
+              }
             ],
-            "total_usd": 0,
-            "route": "rep",
-            "status": "rep_review",
+            "reasons": [],
+            "problems": [],
+            "total_usd": 1273.09,
+            "route": "auto",
+            "status": "draft_quote_ready",
             "usage": {
               "model": "claude-opus-5-5",
               "input_tokens": 4119,
@@ -2852,7 +3020,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02431,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2944,7 +3112,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02579,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3036,7 +3204,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02561,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3135,7 +3303,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02279,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3228,7 +3396,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02353,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3321,7 +3489,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02329,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3421,7 +3589,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02386,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3512,7 +3680,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02452,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3603,7 +3771,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02386,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3701,7 +3869,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02858,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3794,7 +3962,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02866,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3887,7 +4055,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02868,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3987,7 +4155,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02426,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4078,7 +4246,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0243,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4169,7 +4337,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02482,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4336,7 +4504,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02164,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4405,7 +4573,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02188,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4550,7 +4718,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02218,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4619,7 +4787,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02246,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4695,7 +4863,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4839,7 +5007,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01966,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4919,7 +5087,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02162,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4988,7 +5156,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02144,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5057,7 +5225,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02112,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5133,7 +5301,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02073,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5202,7 +5370,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02133,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5271,7 +5439,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02083,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5347,7 +5515,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02028,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5437,7 +5605,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02058,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5527,7 +5695,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.0202,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5624,7 +5792,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02028,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5714,7 +5882,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01992,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5804,7 +5972,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02064,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5901,7 +6069,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02052,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5991,7 +6159,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01998,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6081,7 +6249,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02036,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6243,7 +6411,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02188,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6321,7 +6489,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02216,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6406,7 +6574,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01976,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6496,7 +6664,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0207,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6586,7 +6754,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0198,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6683,7 +6851,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0267,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6818,7 +6986,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02722,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6953,7 +7121,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02718,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7095,7 +7263,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.01995,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7186,7 +7354,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02005,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7277,7 +7445,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02009,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7375,7 +7543,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.0229,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7485,7 +7653,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02558,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7595,7 +7763,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02508,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7800,7 +7968,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02278,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7888,7 +8056,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0004,
           "cost_usd": 0.02214,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7983,7 +8151,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02031,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8071,7 +8239,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02029,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8159,7 +8327,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0002,
+          "latency_s": 0.0003,
           "cost_usd": 0.02021,
           "judge_cost_usd": 0.0,
           "verdicts": {

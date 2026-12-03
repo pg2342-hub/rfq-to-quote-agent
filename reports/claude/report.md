@@ -1,33 +1,33 @@
-# go-live gate: NO-GO
+# go-live gate: GO
 
 Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
-- all 3 runs: all RFQs passed 25 of 30, needs 27 (no-go)
+- every rule held on all 3 run(s), no critical failures
 
 ## Pass counts by run
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 25 of 30 | 0 |
-| 2 | 25 of 30 | 0 |
-| 3 | 25 of 30 | 0 |
+| 1 | 30 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 30 of 30 | 0 |
 
-Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.2 ms per case.
+Agent cost 2.0199 USD, judge cost 0.0000 USD, mean latency 0.3 ms per case.
 
 ## Cases
 
 | Case | Group | Result | Failed checks |
 |---|---|---|---|
-| Full sticks of tube, in stock | stock_full | 0 of 3 runs | route |
+| Full sticks of tube, in stock | stock_full | 3 of 3 runs |  |
 | Two sheet gauges in one line of shorthand | stock_full | 3 of 3 runs |  |
 | Plate in feet, not inches | stock_full | 3 of 3 runs |  |
-| Rebar ordered by weight | stock_full | 0 of 3 runs | route |
+| Rebar ordered by weight | stock_full | 3 of 3 runs |  |
 | Beams for a jobsite | stock_full | 3 of 3 runs |  |
-| Tube cut to length | saw_cut | 0 of 3 runs | route |
-| Short cut pieces of round bar | saw_cut | 0 of 3 runs | route |
+| Tube cut to length | saw_cut | 3 of 3 runs |  |
+| Short cut pieces of round bar | saw_cut | 3 of 3 runs |  |
 | Two angle sizes, two cut lengths | saw_cut | 3 of 3 runs |  |
 | Half-length cuts that need a full stick each | saw_cut | 3 of 3 runs |  |
-| Full joints and cut pieces of the same pipe | saw_cut | 0 of 3 runs | route |
+| Full joints and cut pieces of the same pipe | saw_cut | 3 of 3 runs |  |
 | Plasma-cut parts from a drawing | custom | 3 of 3 runs |  |
 | Plate cut to squares | custom | 3 of 3 runs |  |
 | Mitered tube | custom | 3 of 3 runs |  |

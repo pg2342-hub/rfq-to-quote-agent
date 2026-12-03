@@ -19,7 +19,15 @@ ROUTES = {"auto", "rep", "ask"}
 
 def gnorm(g: str | None) -> str:
     g = (g or "").upper().replace("GRADE", "GR").replace(" ", "").replace("-", "")
-    return re.sub(r"GR(\d)", r"\1", g)
+    g = re.sub(r"COLDFINISH(ED)?|COLDDRAWN", "CF", g).replace("HOTROLLED", "HR")
+    return re.sub(r"GR\.?(\w)", r"\1", g)
+
+
+def grade_ok(requested: str | None, catalog_grade: str) -> bool:
+    """The customer may write less than the catalog does ("A500" for A500 Gr B, "gr 60" for
+    A615 Gr 60). That is a match. A different grade (4130 for 4140 HT, AR500 for AR400) is not."""
+    req, cat = gnorm(requested), gnorm(catalog_grade)
+    return not req or req in cat
 
 
 def finalize(reading: dict) -> dict:
@@ -41,7 +49,7 @@ def finalize(reading: dict) -> dict:
             out["problems"].append(f"unknown sku {sku}")
             continue
         item = items()[sku]
-        if ln.get("grade_requested") and gnorm(ln["grade_requested"]) != gnorm(item["grade"]):
+        if not grade_ok(ln.get("grade_requested"), item["grade"]):
             out["problems"].append(f"{sku} is {item['grade']} but the customer asked for {ln['grade_requested']}")
             continue
         if ln.get("processing") == "other":

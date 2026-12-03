@@ -9,23 +9,23 @@
    "type": "stock_full",
    "label": "Full stock units",
    "cases": 5,
-   "passes": 9,
+   "passes": 15,
    "tries": 15,
    "critical": 0,
    "to_person": 0,
    "person_tries": 0,
-   "status": "Stays in rep review"
+   "status": "Auto-send candidate, week 5"
   },
   {
    "type": "saw_cut",
    "label": "Saw cut to length",
    "cases": 5,
-   "passes": 6,
+   "passes": 15,
    "tries": 15,
    "critical": 0,
    "to_person": 0,
    "person_tries": 0,
-   "status": "Stays in rep review"
+   "status": "Auto-send candidate, week 5"
   },
   {
    "type": "multi_line",
